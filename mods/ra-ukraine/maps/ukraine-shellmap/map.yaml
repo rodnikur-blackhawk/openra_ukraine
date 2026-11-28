@@ -511,5 +511,29 @@ Actors:
 	RussiaWire3: barb
 		Location: 41,41
 		Owner: Russia
+	UkraineStugna: stugna
+		Location: 27,20
+		Owner: Ukraine
+	UkraineDroneBunker: dbnk
+		Location: 27,25
+		Owner: Ukraine
+	EnglandTurret: gun
+		Location: 28,32
+		Owner: England
+	EnglandPillbox: pbox
+		Location: 28,37
+		Owner: England
+	USSRTeslaCoil: tsla
+		Location: 39,20
+		Owner: USSR
+	USSRFlameTower: ftur
+		Location: 39,25
+		Owner: USSR
+	RussiaTeslaCoil: tsla
+		Location: 39,32
+		Owner: Russia
+	RussiaFlameTower: ftur
+		Location: 39,37
+		Owner: Russia
 
 Rules: rules.yaml

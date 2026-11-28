@@ -27,3 +27,12 @@ World:
 
 BRIK:
 	-Crushable:
+
+# Supply the shellmap bases and their powered defenses from the existing plants.
+POWR:
+	Power:
+		Amount: 400
+
+APWR:
+	Power:
+		Amount: 400

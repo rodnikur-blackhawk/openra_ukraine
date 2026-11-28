@@ -10,7 +10,7 @@ Metadata:
 
 PackageFormats: Mix
 
-FileSystem: ContentInstallerFileSystem
+FileSystem: UkrainianContentFileSystem
 	SystemPackages:
 		^EngineDir
 		$ra: ra
@@ -72,10 +72,10 @@ FileSystem: ContentInstallerFileSystem
 		content|expand/mwrench1.aud
 		content|expand/myeehaw1.aud
 		content|expand/myes1.aud
-	ContentInstallerMod: ra-content
+	ContentInstallerMod: ra-ukraine-content
 
 MapFolders:
-	ra|maps: System
+	ukrainian-ra-maps|maps: System
 	ukraine|maps: System
 	~^SupportDir|maps/ra/release-20250330: User
 
@@ -181,14 +181,14 @@ ChromeLayout:
 	common|chrome/text-notifications.yaml
 
 FluentMessages:
-	common|fluent/common.ftl
-	common|fluent/chrome.ftl
-	common|fluent/hotkeys.ftl
-	common|fluent/rules.ftl
-	ra|fluent/ra.ftl
-	ra|fluent/chrome.ftl
-	ra|fluent/hotkeys.ftl
-	ra|fluent/rules.ftl
+	ukraine|fluent/common/common.ftl
+	ukraine|fluent/common/chrome.ftl
+	ukraine|fluent/common/hotkeys.ftl
+	ukraine|fluent/common/rules.ftl
+	ukraine|fluent/ra/ra.ftl
+	ukraine|fluent/ra/chrome.ftl
+	ukraine|fluent/ra/hotkeys.ftl
+	ukraine|fluent/ra/rules.ftl
 	ukraine|fluent/ukraine.ftl
 
 AllowUnusedFluentMessagesInExternalPackages: false
@@ -276,7 +276,7 @@ Fonts:
 		Ascender: 26
 
 Missions:
-	ra|missions.yaml
+	ukraine|fluent/missions.yaml
 
 MapGrid:
 	TileSize: 24,24

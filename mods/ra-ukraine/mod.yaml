@@ -46,6 +46,7 @@ FileSystem: ContentInstallerFileSystem
 		ra|bits
 		ra|bits/desert
 		ukraine|bits
+		ukraine|audio/ukraine
 	RequiredContentFiles:
 		content|expand/chrotnk1.aud
 		content|expand/fixit1.aud
@@ -207,6 +208,7 @@ Voices:
 
 Notifications:
 	ra|audio/notifications.yaml
+	ukraine|audio/notifications.yaml
 
 Music:
 	ra|audio/music.yaml

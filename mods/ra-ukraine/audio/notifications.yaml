@@ -1,0 +1,8 @@
+# Imported WAVs are selected only for the Ukraine faction.
+Speech:
+	Prefixes:
+		ukraine: ua_eva_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: EnemyDetected,StartGame,UnitStolen
+	DisableVariants: EnemyDetected,StartGame,UnitStolen

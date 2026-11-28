@@ -1,0 +1,38 @@
+Player:
+	-ConquestVictoryConditions:
+	LobbyPrerequisiteCheckbox@GLOBALBOUNTY:
+		Enabled: False
+		Locked: True
+
+World:
+	-CrateSpawner:
+	-SpawnStartingUnits:
+	-MapStartingLocations:
+	-StartGameNotification:
+	MusicPlaylist:
+		BackgroundMusic: intro
+		AllowMuteBackgroundMusic: true
+		DisableWorldSounds: true
+	LuaScript:
+		Scripts: ukraine-shellmap.lua
+
+^Building:
+	DamageMultiplier@SHELLMAP:
+		Modifier: 0
+
+^Wall:
+	-Crushable:
+	DamageMultiplier@SHELLMAP:
+		Modifier: 0
+
+BRIK:
+	-Crushable:
+
+# Supply the shellmap bases and their powered defenses from the existing plants.
+POWR:
+	Power:
+		Amount: 400
+
+APWR:
+	Power:
+		Amount: 400

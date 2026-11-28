@@ -1,0 +1,23 @@
+# Red Alert: Ukraine - OpenRA Edition
+
+## 1.5.0
+
+### Ukrainian localization
+
+- Ukrainian is enabled by default. The main menu, settings, lobby, map editor, installer, in-game notifications, and unit descriptions for all factions are available in Ukrainian.
+- Translated the titles, briefings, objectives, and written dialogue for 59 Red Alert missions.
+- Added new English-language EVA announcements and unit voice responses for the Ukrainian faction.
+
+### Main menu
+
+- Added a trident shield icon and new **Red Alert: Ukraine - OpenRA Edition** branding.
+- The background battle pits Ukraine and England against the USSR and Russia. All four sides receive reinforcements.
+- Added concrete walls, barbed wire, and sandbags in front of each base, with gaps for troops to pass through. Ukraine fields a Stugna-P emplacement and a drone bunker. England has a gun turret and a pillbox. Each Soviet base has a Tesla Coil and a flame tower.
+
+### Installation and compatibility
+
+- Added **`RedAlert-Ukraine.exe`**, a Windows x64 launcher with a built-in icon. It starts the mod using your existing OpenRA installation.
+- Requires **OpenRA `release-20250330`**. Extract the archive into the OpenRA folder containing `RedAlert.exe`. All multiplayer participants need the same mod version.
+- Translated missions have new map IDs. Older saves and replays for those missions may fail to load.
+
+[Installation guide](INSTALL.md)

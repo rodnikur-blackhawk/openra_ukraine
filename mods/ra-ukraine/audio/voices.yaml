@@ -1,9 +1,95 @@
-# --- changes to voices.yaml
+# Imported responses use the original sound pools with Ukrainian variants.
 
 GenericVoice:
+	Prefixes:
+		ukraine: ua_unt_
 	Variants:
-		ukraine: .v01,.v03
+		ukraine: .v01.wav,.v03.wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
 
 VehicleVoice:
+	Prefixes:
+		ukraine: ua_unt_
 	Variants:
-		ukraine: .v00,.v02
+		ukraine: .v00.wav,.v02.wav
+
+EngineerVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+MedicVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+MechanicVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+SpyVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+ThiefVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Action,Die,Burned,Zapped
+	DisableVariants: Action,Die,Burned,Zapped
+
+ShokVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+CivilianMaleVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+CivilianFemaleVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+EinsteinVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+
+StavrosVoice:
+	Prefixes:
+		ukraine: ua_unt_
+	Variants:
+		ukraine: .wav
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped

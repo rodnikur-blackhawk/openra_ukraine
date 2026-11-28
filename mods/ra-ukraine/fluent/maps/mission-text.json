@@ -1,0 +1,600 @@
+{
+  "allies-01": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 01:   In the Thick of It": "Title: 01:   У гущі подій"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Rescue Einstein from the Headquarters inside the Soviet complex.\\n\\nOnce found, evacuate him via helicopter from the signal flare's location.\\n\\nEinstein and Tanya must be kept alive at all costs.\\n\\nBeware the Soviet's Tesla Coils.\\n\\nDirect Tanya to destroy the westmost power plants to take them offline.\\n": "\t\tBriefing: Визволіть Айнштайна зі штабу всередині радянського комплексу.\\n\\nКоли знайдете його, евакуюйте гелікоптером із місця, позначеного сигнальною ракетою.\\n\\nАйнштайн і Таня мають вижити за будь-яку ціну.\\n\\nСтережіться радянських котушок Тесли. Накажіть Тані знищити крайні західні електростанції, щоб їх знеструмити."
+    }
+  },
+  "allies-02": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl, map.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl, map.ftl",
+      "Title: 02:   Five to One": "Title: 02:   П’ять до одного"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A critical supply convoy is due through this area in 10 minutes, but Soviet forces have blocked the road in several places.\\n\\nUnless you can clear them out, those supplies will never make it to the front.\\n\\nThe convoy will come from the northwest, and time is short, so work quickly.": "\t\tBriefing: За 10 хвилин через цю місцевість пройде важлива колона постачання, але радянські війська перекрили дорогу в кількох місцях.\\n\\nРозчистіть шлях, інакше постачання не дійде до фронту. Колона прибуде з північного заходу. Поспішайте."
+    }
+  },
+  "allies-03a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 03a: Dead End": "Title: 03a: Глухий кут"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: LANDCOM 16 HQS.\\nTOP SECRET.\\nTO: FIELD COMMANDER A9\\n\\nINTELLIGENCE RECON SHOWS HEAVY\\nSOVIET MOVEMENT IN YOUR AREA.\\nNEARBY BRIDGES ARE KEY TO SOVIET\\nADVANCEMENT. DESTROY ALL BRIDGES\\nASAP. TANYA WILL ASSIST. KEEP HER\\nALIVE AT ALL COSTS.\\n\\nCONFIRMATION CODE 1612.\\n\\nTRANSMISSION ENDS.\\n": "\t\tBriefing: ШТАБ СУХОПУТНОГО КОМАНДУВАННЯ № 16. ЦІЛКОМ ТАЄМНО. ПОЛЬОВОМУ КОМАНДИРУ A9.\\n\\nРОЗВІДКА ПОВІДОМЛЯЄ ПРО АКТИВНИЙ РУХ РАДЯНСЬКИХ ВІЙСЬК. НАЙБЛИЖЧІ МОСТИ НЕОБХІДНІ ВОРОГУ ДЛЯ НАСТУПУ. ЗНИЩІТЬ УСІ МОСТИ ЯКНАЙШВИДШЕ. ТАНЯ ВАМ ДОПОМОЖЕ. ЗБЕРЕЖІТЬ ЇЙ ЖИТТЯ ЗА БУДЬ-ЯКУ ЦІНУ.\\n\\nКОД ПІДТВЕРДЖЕННЯ 1612. КІНЕЦЬ ПЕРЕДАЧІ."
+    }
+  },
+  "allies-03b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 03b: Dead End": "Title: 03b: Глухий кут"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: LANDCOM 16 HQS.\\nTOP SECRET.\\nTO: FIELD COMMANDER A9\\n\\nINTELLIGENCE RECON SHOWS HEAVY\\nSOVIET MOVEMENT IN YOUR AREA.\\nNEARBY BRIDGES ARE KEY TO SOVIET\\nADVANCEMENT. DESTROY ALL BRIDGES\\nASAP. TANYA WILL ASSIST. KEEP HER\\nALIVE AT ALL COSTS.\\n\\nCONFIRMATION CODE 1612.\\n\\nTRANSMISSION ENDS.\\n": "\t\tBriefing: ШТАБ СУХОПУТНОГО КОМАНДУВАННЯ № 16. ЦІЛКОМ ТАЄМНО. ПОЛЬОВОМУ КОМАНДИРУ A9.\\n\\nРОЗВІДКА ПОВІДОМЛЯЄ ПРО АКТИВНИЙ РУХ РАДЯНСЬКИХ ВІЙСЬК. НАЙБЛИЖЧІ МОСТИ НЕОБХІДНІ ВОРОГУ ДЛЯ НАСТУПУ. ЗНИЩІТЬ УСІ МОСТИ ЯКНАЙШВИДШЕ. ТАНЯ ВАМ ДОПОМОЖЕ. ЗБЕРЕЖІТЬ ЇЙ ЖИТТЯ ЗА БУДЬ-ЯКУ ЦІНУ.\\n\\nКОД ПІДТВЕРДЖЕННЯ 1612. КІНЕЦЬ ПЕРЕДАЧІ."
+    }
+  },
+  "allies-04": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl, map.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl, map.ftl",
+      "Title: 04:   Ten to One": "Title: 04:   Десять до одного"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Soviet forces are trying to retake the pass you cleared for our convoys.\\n\\nDon't let this happen. Hold the pass and prevent the Soviets from taking this vital area.\\n\\nDestroy all Soviet units and buildings in this region.": "\t\tBriefing: Радянські війська намагаються відбити перевал, який ви розчистили для наших колон.\\n\\nУтримайте перевал і не дайте противнику захопити цю важливу ділянку.\\n\\nЗнищіть усі радянські війська й споруди в регіоні."
+    }
+  },
+  "allies-05a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl, map.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl, map.ftl",
+      "Title: 05a: Tanya's Tale": "Title: 05a: Історія Тані"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Rescue Tanya.\\n\\nOnce disguised, your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet base where he can hijack a truck and free Tanya.\\n\\nWith Tanya's help, take out the air defenses on the island so a Chinook can arrive to rescue her.\\n\\nThen destroy all remaining Soviet buildings and units.": "\t\tBriefing: Визволіть Таню.\\n\\nЗамаскованого шпигуна можуть виявити лише собаки. Відправте його на військовий завод сусідньої радянської бази, де він зможе викрасти вантажівку й визволити Таню.\\n\\nЗа допомогою Тані знищіть ППО острова, щоб за нею міг прилетіти «Чинук».\\n\\nПотім знищіть решту радянських військ і споруд."
+    }
+  },
+  "allies-05b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 05b: Tanya's Tale": "Title: 05b: Історія Тані"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Rescue Tanya.\\n\\nOnce disguised, your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet base where he can hijack a truck and free Tanya.\\n\\nWith Tanya's help, take out the air defenses on the island so a Chinook can arrive to rescue her.\\n\\nThen destroy all remaining Soviet buildings and units.": "\t\tBriefing: Визволіть Таню.\\n\\nЗамаскованого шпигуна можуть виявити лише собаки. Відправте його на військовий завод сусідньої радянської бази, де він зможе викрасти вантажівку й визволити Таню.\\n\\nЗа допомогою Тані знищіть ППО острова, щоб за нею міг прилетіти «Чинук».\\n\\nПотім знищіть решту радянських військ і споруд."
+    }
+  },
+  "allies-05c": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 05c: Tanya's Tale": "Title: 05c: Історія Тані"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Rescue Tanya.\\n\\nOnce disguised, your spy can move past any enemy unit, except dogs, without being detected. Direct him into the weapons factory located at a nearby Soviet base where he can hijack a truck and free Tanya.\\n\\nWith Tanya's help, take out the air defenses on the island so a Chinook can arrive to rescue her.\\n\\nThen destroy all remaining Soviet buildings and units.": "\t\tBriefing: Визволіть Таню.\\n\\nЗамаскованого шпигуна можуть виявити лише собаки. Відправте його на військовий завод сусідньої радянської бази, де він зможе викрасти вантажівку й визволити Таню.\\n\\nЗа допомогою Тані знищіть ППО острова, щоб за нею міг прилетіти «Чинук».\\n\\nПотім знищіть решту радянських військ і споруд."
+    }
+  },
+  "allies-06a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 06a: Cripple Iron Curtain Research": "Title: 06a: Зірвати дослідження «Залізної завіси»"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Priority one is to establish a base and get your spy into one of the Soviet Tech Centers across the gulf.\\nData on the Iron Curtain is in there and we need it.\\n\\nOnce you get the data, complete your mission...\\nWipe out everything.": "\t\tBriefing: Спершу розгорніть базу й проведіть шпигуна до одного з радянських техцентрів по той бік затоки. Там містяться потрібні нам дані про «Залізну завісу».\\n\\nКоли здобудете дані, завершіть місію. Знищіть усе."
+    }
+  },
+  "allies-06b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 06b: Cripple Iron Curtain Research": "Title: 06b: Зірвати дослідження «Залізної завіси»"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Priority one is to establish a base and get your spy into one of the Soviet Tech Centers across the gulf.\\nData on the Iron Curtain is in there and we need it.\\n\\nOnce you get the data, complete your mission...\\nWipe out everything.": "\t\tBriefing: Спершу розгорніть базу й проведіть шпигуна до одного з радянських техцентрів по той бік затоки. Там містяться потрібні нам дані про «Залізну завісу».\\n\\nКоли здобудете дані, завершіть місію. Знищіть усе."
+    }
+  },
+  "allies-07": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 07:   Sunken Treasure": "Title: 07:   Затонулий скарб"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: LANDCOM 16 HQS.\\nTOP SECRET.\\nTO: FIELD COMMANDER A9\\n\\nINTERCEPTION OF SOVIET COMMUNIQUE INDICATES THAT THEIR IRON CURTAIN RESEARCH WAS SET BACK BY ESPIONAGE. EXCELLENT WORK, COMMANDER!\\n\\nCOMMUNIQUE WAS TRACED BACK TO A SECRET SOVIET BASE IN BORNHOLM. INVESTIGATE POSSIBLE CONNECTION WITH IRON CURTAIN RESEARCH. CAPTURE RADAR CENTER AND DESTROY SUB PRODUCTION CAPABILITY.\\n\\nCONFIRMATION CODE 1138.\\n\\nTRANSMISSION ENDS.\\n": "\t\tBriefing: ШТАБ СУХОПУТНОГО КОМАНДУВАННЯ № 16. ЦІЛКОМ ТАЄМНО. ПОЛЬОВОМУ КОМАНДИРУ A9.\\n\\nПЕРЕХОПЛЕНЕ ПОВІДОМЛЕННЯ СВІДЧИТЬ, ЩО НАШ ШПИГУН ЗАГАЛЬМУВАВ РАДЯНСЬКІ ДОСЛІДЖЕННЯ «ЗАЛІЗНОЇ ЗАВІСИ». ЧУДОВА РОБОТА, КОМАНДИРЕ!\\n\\nДЖЕРЕЛО ПОВІДОМЛЕННЯ — СЕКРЕТНА РАДЯНСЬКА БАЗА НА БОРНГОЛЬМІ. З’ЯСУЙТЕ, ЧИ ПОВ’ЯЗАНА ВОНА З ДОСЛІДЖЕННЯМИ. ЗАХОПІТЬ РАДАР І ЗНИЩІТЬ ВИРОБНИЦТВО ПІДВОДНИХ ЧОВНІВ.\\n\\nКОД ПІДТВЕРДЖЕННЯ 1138. КІНЕЦЬ ПЕРЕДАЧІ."
+    }
+  },
+  "allies-08a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 08a: Protect the Chronosphere": "Title: 08a: Захистити Хроносферу"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Our latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. \\n\\nProtect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!": "\t\tBriefing: У цій дослідній станції міститься наша новітня розробка — Хроносфера. Таймер показує час до завершення критично важливого експерименту. Радянські війська дізналися про нього й наближаються.\\n\\nЗахищайте Хроносферу й дослідний техцентр. До завершення відліку забезпечте базу електроенергією, інакше все буде втрачено!"
+    }
+  },
+  "allies-08b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 08b: Protect the Chronosphere": "Title: 08b: Захистити Хроносферу"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Our latest technology, the Chronosphere, is housed in this research station. The timer represents the appointed time for the completion of a vital experiment. The Soviets have learned of this and are moving in. \\n\\nProtect the Chronosphere and the Advanced-Tech research center. Make sure the base is fully powered at the appointed time. If not, all will be lost!": "\t\tBriefing: У цій дослідній станції міститься наша новітня розробка — Хроносфера. Таймер показує час до завершення критично важливого експерименту. Радянські війська дізналися про нього й наближаються.\\n\\nЗахищайте Хроносферу й дослідний техцентр. До завершення відліку забезпечте базу електроенергією, інакше все буде втрачено!"
+    }
+  },
+  "allies-09a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 09a: Evacuate Kosygin": "Title: 09a: Евакуювати Косигіна"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: One of Stalin's top atomic strategists, Vladimir Kosygin, wishes to defect. His knowledge of Stalin's atomic strategies is invaluable to us. We will extract him from the Riga compound where he is stationed.\\n\\nUse a spy to infiltrate the Soviet command center and contact Kosygin. Once he is out of the building, guide him back to your base any way you can.": "\t\tBriefing: Володимир Косигін, один із провідних фахівців Сталіна з ядерної стратегії, хоче перейти на наш бік. Його знання для нас безцінні. Виведіть його з комплексу в Ризі.\\n\\nВідправте шпигуна до радянського командного центру, щоб зв’язатися з Косигіним. Коли Косигін вийде з будівлі, будь-яким способом доправте його на базу."
+    }
+  },
+  "allies-10a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 10a: Suspicion": "Title: 10a: Підозра"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Kosygin has indicated that this is the site of Stalin's main atomic weapons plant. Use extreme care in approaching the Soviet base -- we don't know if any atomic bombs are armed. Take the facility offline and destroy any atomic weapons that exist.": "\t\tBriefing: Косигін вказав на місце головного заводу ядерної зброї Сталіна. Наближайтеся до бази вкрай обережно: невідомо, чи вже приведено бомби в бойову готовність. Виведіть об’єкт із ладу й знищіть наявну ядерну зброю."
+    }
+  },
+  "allies-10b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 10b: Evidence": "Title: 10b: Докази"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Now that the complex has been infiltrated, the launch control centers must be deactivated. Get your engineers to the control centers and deactivate them before the missiles reach their targets.\\n\\nEnemy technicians can help in locating the control centers if they are kept alive.": "\t\tBriefing: Тепер, коли ми проникли в комплекс, потрібно вивести з ладу центри керування пусками. Доправте туди інженерів, перш ніж ракети досягнуть цілей.\\n\\nВорожі техніки можуть допомогти знайти центри керування, якщо залишаться живі."
+    }
+  },
+  "allies-13": {
+    "allies13.lua": {
+      "\t\tTrigger.AfterDelay(1, function() UserInterface.SetMissionText(\"We're too late!\", USSR.Color) end)": "\t\tTrigger.AfterDelay(1, function() UserInterface.SetMissionText(\"Ми запізнилися!\", USSR.Color) end)"
+    },
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 13:   Focused Blast": "Title: 13:   Спрямований вибух"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: LANDCOM 16 HQS.\\nTOP SECRET.\\nTO: FIELD COMMANDER A9\\n\\nCONGRATULATIONS. CAPTURING TECH CENTERS HAS REVEALED AN UNDERGROUND WEAPONS FACILITY. PLACE EXPLOSIVE CHARGES ON ALL GENERATORS. RESULTING EXPOSIONS SHOULD DESTROY FACILITY.\\nGET OUT BEFORE NERVE GAS IS USED.\\n\\nTRANSMISSION ENDS.": "\t\tBriefing: ШТАБ СУХОПУТНОГО КОМАНДУВАННЯ № 16. ЦІЛКОМ ТАЄМНО. ПОЛЬОВОМУ КОМАНДИРУ A9.\\n\\nВІТАЄМО. ЗАХОПЛЕННЯ ТЕХЦЕНТРІВ ДОПОМОГЛО ВИЯВИТИ ПІДЗЕМНИЙ ЗБРОЙОВИЙ КОМПЛЕКС. УСТАНОВІТЬ ЗАРЯДИ НА ВСІХ ГЕНЕРАТОРАХ. ВИБУХИ МАЮТЬ ЗНИЩИТИ КОМПЛЕКС. ВИБЕРІТЬСЯ ЗВІДТИ ДО ЗАСТОСУВАННЯ НЕРВОВО-ПАРАЛІТИЧНОГО ГАЗУ.\\n\\nКІНЕЦЬ ПЕРЕДАЧІ."
+    }
+  },
+  "ant-01": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 01: Discovery": "Title: 01: Відкриття"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We've lost contact with one of our outposts. Before it went offline, we received a brief communique about giant ants. We're unsure what to make of this report, so we need you to investigate.  \\n\\nScout the area, bring the outpost back online, and report your findings. If there is a threat, reinforcements will be sent in to help you.  \\n\\nKeep the base operational and maintain radio contact -- losing this outpost again is not an option.": "\t\tBriefing: Ми втратили зв’язок з одним із форпостів. Перед цим надійшло коротке повідомлення про гігантських мурах. З’ясуйте, що сталося.\\n\\nРозвідайте місцевість, відновіть роботу форпосту й доповісте про результати. Якщо виявите загрозу, отримаєте підкріплення.\\n\\nТримайте базу в робочому стані та підтримуйте радіозв’язок. Ми не можемо знову втратити форпост."
+    }
+  },
+  "ant-03": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 03: Hunt!": "Title: 03: Полювання!"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The source of the ants' activity has been pinpointed to this area, we suspect that their nests are here -- they must be destroyed!\\n\\nA team of civilian specialists is en-route to your location. Use them to gas all the ant nests and exterminate any ants that you encounter.\\n\\nBe careful -- these creatures can chew through anything. Good luck.": "\t\tBriefing: Ми виявили, звідки йдуть мурахи. Імовірно, тут розташовані їхні гнізда. Знищіть їх!\\n\\nДо вас прямує група цивільних фахівців. З їхньою допомогою обробіть усі гнізда газом і знищіть усіх мурах, яких зустрінете.\\n\\nБудьте обережні: ці створіння можуть прогризти що завгодно. Удачі."
+    }
+  },
+  "evacuation": {
+    "map.yaml": {
+      "Categories: Mission, Cooperative Mission": "Categories: Місія, Кооперативна місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Evacuation": "Title: Евакуація"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: One of our outposts is under heavy attack from a nearby Soviet base. Einstein, Tanya and many of our forces were evacuated by helicopter, but were shot down on the other side of the river. Fortunately they survived the crash, but are now stranded in enemy territory and must fight their way out. The air defenses must be eliminated before another Search & Rescue helicopter can arrive.\\n\\nMeanwhile, those left at the base need to fend off Soviet attacks.\\n": "\t\tBriefing: Радянські війська з сусідньої бази атакують наш форпост. Гелікоптер, яким евакуювали Айнштайна, Таню та частину наших військ, збили на іншому березі річки. Вони вижили, але застрягли на ворожій території. Знищіть ППО, щоб міг прилетіти інший рятувальний гелікоптер.\\n\\nТим часом ті, хто лишився на базі, мають відбивати радянські атаки."
+    }
+  },
+  "exodus": {
+    "map.yaml": {
+      "Categories: Mission, Cooperative Mission": "Categories: Місія, Кооперативна місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Exodus": "Title: Вихід"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We are being flanked from both sides. Evacuate before the remaining Allied forces in the area are wiped out. Einstein has recently developed a technology which allows us to obscure units from the enemy. Pull out at least one prototype mobile gap generator intact.": "\t\tBriefing: Нас обходять із двох боків. Евакуюйте війська Союзників, перш ніж їх знищать. Айнштайн нещодавно розробив технологію маскування військ. Вивезіть щонайменше один справний прототип мобільного генератора затемнення."
+    }
+  },
+  "fall-of-greece-1-personal-war": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Fall of Greece 1: Personal War": "Title: Падіння Греції 1: Особиста війна"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: With the fighting fast approaching Athens, Stavros insists on surveying the damage in his hometown in Greece.\\n\\nYou must escort Stavros through the town to a nearby friendly outpost. Once you reach it, evacuate him to safety.\\n\\nIf anything should happen, get Stavros to safety by any means necessary. He must be kept alive.": "\t\tBriefing: Бої швидко наближаються до Афін. Ставрос наполягає на тому, щоб оглянути руйнування у своєму рідному місті.\\n\\nПроведіть його через місто до дружнього форпосту й евакуюйте.\\n\\nЯкщо щось піде не так, виведіть Ставроса в безпечне місце будь-яким способом. Він має вижити."
+    }
+  },
+  "fall-of-greece-2-evacuation": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Fall of Greece 2: Evacuation": "Title: Падіння Греції 2: Евакуація"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Soviet forces are advancing into rural Athens, threatening the civilian population. Evacuate civilians from each of the four towns to the island in the northeast. \\n\\nThe civilians are hiding in the town churches, and will only come out once when you enter the town. Get in, get them out, and get them to the island.\\n\\nThe civilians are your primary objective - removing the Soviet threat is optional.": "\t\tBriefing: Радянські війська наступають на околиці Афін і загрожують цивільним. Евакуюйте людей з усіх чотирьох містечок на острів на північному сході.\\n\\nЦивільні ховаються в церквах і вийдуть лише під час вашого першого входу до містечка. Заберіть їх і доставте на острів.\\n\\nГоловне завдання — порятунок цивільних. Знищення радянських військ необов’язкове."
+    }
+  },
+  "fort-lonestar": {
+    "map.yaml": {
+      "FluentMessages: ra|fluent/lua.ftl, map.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, map.ftl"
+    }
+  },
+  "in-the-nick-of-time": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: In the Nick of Time": "Title: В останню мить"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The situation is critical! The Soviets have taken over a small research base in the north. During the conflict, a chronosphere was badly damaged. We fear it could explode.\\n\\nInside the base is a group of scientists that were captured during the takeover. They must be rescued before the chronosphere explodes. Fight your way back into the base and retrieve them.\\n\\nBe careful -- there is only one way in and out of the base, a lone bridge. It must be protected to ensure evacuation.": "\t\tBriefing: Ситуація критична! Радянські війська захопили невелику дослідну базу на півночі. Під час бою Хроносфера зазнала серйозних пошкоджень і може вибухнути.\\n\\nПробийтеся на базу й урятуйте полонених науковців, перш ніж це станеться.\\n\\nЄдиний шлях до бази — міст. Захистіть його, щоб евакуація відбулася."
+    }
+  },
+  "infiltration": {
+    "map.yaml": {
+      "Categories: Mission, Cooperative Mission": "Categories: Місія, Кооперативна місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Infiltration": "Title: Проникнення"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Soviets are currently developing a new weapon system at a secret research laboratory. This is a reconnaissance mission. Do not engage until we know what we are up against and wait for reinforcements. Our civilian contacts reported a heavily guarded installation under ruthless command.": "\t\tBriefing: СРСР розробляє нову зброю в секретній дослідній лабораторії. Це розвідувальна місія. З’ясуйте, із чим маєте справу, і дочекайтеся підкріплення перед боєм. За словами наших цивільних інформаторів, об’єкт добре охороняють, а його командування діє безжально."
+    }
+  },
+  "intervention": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Intervention": "Title: Втручання"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Soviet Air Force is conducting air raids on a civilian village.\\n\\nWe must do everything in our power to stop them!\\n\\nYour job is to establish a base on the mainland ASAP. We can prevent the village's destruction by capturing the enemy's Air Force Headquarters. The enemy base is heavily guarded. You won't have time to build a force big enough to overpower the Soviet defenses. Find a way to sneak in!\\n\\nGood luck, Commander!\\n": "\t\tBriefing: Радянська авіація бомбардує селище з цивільними. Ми маємо зупинити нальоти!\\n\\nЯкнайшвидше розгорніть базу на материку. Щоб урятувати селище, захопіть штаб ворожих повітряних сил. Базу добре охороняють, а часу на створення великого війська немає. Знайдіть спосіб проникнути всередину.\\n\\nУдачі, командире!"
+    }
+  },
+  "monster-tank-madness": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Monster Tank Madness": "Title: Шалені супертанки"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Dr. Demitri, creator of a Soviet Super Tank, wants to defect.\\n\\nWe planned to extract him while the Soviets were testing their new weapon, but something has gone wrong.\\n\\nThe Super Tanks are out of control, and Demitri is missing -- likely hiding in the village to the far south.\\n\\nFind our outpost and start repairs on it, then find and evacuate Demitri.\\n\\nAs for the tanks, we can reprogram them. Send a spy into the Soviet radar dome in the NE, turning the tanks on their creators.\\n": "\t\tBriefing: Доктор Демітрі, творець радянського супертанка, хоче перейти на наш бік. Ми планували евакуювати його під час випробувань, але супертанки вийшли з-під контролю. Демітрі зник і, ймовірно, ховається в селищі далеко на півдні.\\n\\nЗнайдіть і почніть ремонтувати наш форпост. Потім знайдіть Демітрі й евакуюйте його.\\n\\nСупертанки можна перепрограмувати. Надішліть шпигуна до радянського радара на північному сході, щоб повернути їх проти творців."
+    }
+  },
+  "mousetrap": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Mousetrap": "Title: Мишоловка"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A longtime thorn in our side, the Greek commander Stavros, has finally been cornered. He has taken refuge in an underground bunker full of his Chronosphere technology. Prove to him that no Allied tricks can stop the wrath of the Soviet Union. Track him down, and eliminate him.\\n\\nReturn with results -- we do not want to hear of his escape... only the creative manner of his demise.\\n\\nWe have provided you with engineers that, given the opportunity, can use Chronosphere technology. Do not squander them.": "\t\tBriefing: Грецький командир Ставрос нарешті в пастці. Він переховується в підземному бункері, наповненому обладнанням Хроносфери. Вистежте й ліквідуйте його.\\n\\nПоверніться з результатом. Нас цікавлять обставини його загибелі, а не звістка про втечу.\\n\\nВам надано інженерів, здатних скористатися технологією Хроносфери. Бережіть їх."
+    }
+  },
+  "negotiations": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Negotiations": "Title: Переговори"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A Soviet force has holed up in a small town, threatening to kill a hostage every few minutes until their demands are met. We do not negotiate with terrorists -- explain this to them.\\n\\nLocate the hostages, free as many of them as you can, and get them safely to a nearby abandoned church. Once done, return to your drop-off point, signal for reinforcements, and finish off the Soviet forces.": "\t\tBriefing: Радянський загін засів у містечку й погрожує вбивати по одному заручнику кожні кілька хвилин, поки його вимоги не виконають.\\n\\nЗнайдіть заручників, звільніть якомога більше людей і доправте їх до покинутої церкви неподалік. Потім поверніться до місця висадки, викличте підкріплення й знищіть радянський загін."
+    }
+  },
+  "production-disruption": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Production Disruption": "Title: Зрив виробництва"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Soviets are constructing a new class of submarine capable of launching sea-to-ground missiles. We don't need to tell you the devastation these could cause.\\n\\nTake a small squad of troops and infiltrate their power grid. Once it's down, reinforcements will follow. Then, head north to destroy the sub pen and prevent further construction of these submarines.\\n\\nIf any are built, they must not escape!": "\t\tBriefing: СРСР будує підводні човни нового класу, здатні запускати ракети по наземних цілях.\\n\\nНевеликим загоном проникніть на об’єкти енергомережі. Коли мережа вийде з ладу, прибуде підкріплення. Рухайтеся на північ і знищіть базу підводних човнів, щоб зупинити їх виробництво.\\n\\nЖоден із побудованих човнів не має втекти."
+    }
+  },
+  "sarin-gas-1-crackdown": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Sarin Gas 1: Crackdown": "Title: Зарин 1: Перехоплення"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A Soviet convoy of Sarin nerve gas has stopped at a riverside outpost for refuelling. This is a perfect opportunity to destroy the Sarin shipment, and remove the Soviet threat in the area.\\n\\nUse your forces to destroy the convoy trucks and the base. It is imperative that none of the convoy trucks escape.\\n\\nThe Soviets keep their convoy information in their radar center. If a spy was to infiltrate the facility, it may help us locate the convoy escape routes.": "\t\tBriefing: Радянська колона із зарином зупинилася на форпості біля річки для заправлення. Скористайтеся нагодою, щоб знищити вантаж і радянські сили в районі.\\n\\nЗнищіть базу та всі вантажівки колони. Жодна не має втекти.\\n\\nВідомості про колону зберігаються в радарному центрі. Якщо шпигун проникне туди, дізнаємося шляхи відступу."
+    }
+  },
+  "sarin-gas-2-down-under": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Sarin Gas 2: Down Under": "Title: Зарин 2: Під землею"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We've traced the convoy's route to an underground facility. We suspect that this is a hidden access point to the Soviets' main Sarin plant.\\n\\nLead your troops through the tunnels and remove any opposition you encounter. Be careful -- the Soviets are conducting all kinds of research here, and we don't know what they might use against you.\\n\\nUse spies to scout and infiltrate factories to steal vehicles.\\n\\nThe mission is complete when your forces reach the far exit of the facility.\\n": "\t\tBriefing: Ми відстежили маршрут колони до підземного комплексу. Імовірно, це прихований вхід до головного радянського заводу з виробництва зарину.\\n\\nПроведіть війська крізь тунелі та здолайте опір. Будьте обережні: невідомо, які з розробок тут можуть проти вас застосувати.\\n\\nВикористовуйте шпигунів для розвідки й проникнення на заводи, щоб викрасти техніку.\\n\\nМісію буде завершено, коли ваші війська дістануться дальнього виходу."
+    }
+  },
+  "sarin-gas-3-controlled-burn": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Sarin Gas 3: Controlled Burn": "Title: Зарин 3: Контрольоване спалювання"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We have infiltrated the Soviets' Sarin facility. However, the main entrance is guarded by a wall of Tesla coils. We can't move a large force in until they are taken down.\\n\\nInfiltrate the power grid to the east or destroy the power plants. Once done, reinforcements will arrive.\\n\\nDestroy the Soviet compound, but capture all of the Sarin processor buildings intact -- we can't risk a chemical spill.": "\t\tBriefing: Ми проникли до комплексу з виробництва зарину, але головний вхід охороняють котушки Тесли. Поки вони працюють, великі сили провести не вдасться.\\n\\nПроникніть до енергомережі на сході або знищіть електростанції. Після цього прибуде підкріплення.\\n\\nЗнищіть радянський комплекс, а всі споруди з переробки зарину захопіть неушкодженими, щоб уникнути витоку."
+    }
+  },
+  "shock-therapy": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Shock Therapy": "Title: Шокова терапія"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A small border town has been voicing support for the Allied cause. These people are no longer Soviets, but enemies to our great empire. As enemies, they must be destroyed.\\n\\nTake Stalin's elite shock troopers and demonstrate the iron might of the Soviet army. No doubt, the rabble will seek help from the meagre Allied prescence in the area.\\n\\nWhatever pathetic support they can muster, it will not be enough. Crush them -- let nothing stand in your way.": "\t\tBriefing: Невелике прикордонне містечко підтримало Союзників. Командування оголосило його мешканців ворогами.\\n\\nВедіть елітних бійців Тесли й покажіть силу радянської армії. Місцеві, ймовірно, покличуть на допомогу нечисленні союзні сили.\\n\\nЗдолайте будь-який опір."
+    }
+  },
+  "siberian-conflict-1-fresh-tracks": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Siberian Conflict 1: Fresh Tracks": "Title: Сибірський конфлікт 1: Свіжі сліди"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Soviet activity in Siberia is increasing. A large shipment of atomic material is on its way through this area, and we need it stopped. Destroy all of the Soviet convoy trucks and prevent the Soviets from furthering their atomic testing.\\n\\nBe careful of the convoy truck cargo -- atomic material is highly unstable.\\n\\nThe mission is complete when all the convoy trucks from each convoy have been destroyed.": "\t\tBriefing: Радянська активність у Сибіру зростає. Через цей район прямує велика партія ядерних матеріалів. Знищіть усі вантажівки й зірвіть подальші випробування.\\n\\nСтережіться вантажу: ядерні матеріали вкрай нестабільні.\\n\\nМісія завершиться, коли буде знищено всі вантажівки в усіх колонах."
+    }
+  },
+  "siberian-conflict-3-wasteland": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Siberian Conflict 3: Wasteland": "Title: Сибірський конфлікт 3: Пустка"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The last of the Soviet Siberian forces have ventured into the icy wastelands, where they have established a base. Destroy their stronghold so our Allied forces can advance unimpeded on their march to Moscow.\\n\\nThe mission is complete when all Soviet forces and structures are destroyed.": "\t\tBriefing: Рештки радянських сил у Сибіру відступили до крижаних пусток і звели там базу. Знищіть укріплення, щоб Союзники могли без перешкод продовжити наступ на Москву.\\n\\nМісію буде завершено, коли знищите всі радянські війська та споруди."
+    }
+  },
+  "situation-critical": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Situation Critical": "Title: Критична ситуація"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A radical faction of our forces has stolen a biological weapon, threatening to use it on Allied emplacements. Since the weapon is highly unstable, it could destroy us all if released. \\n\\nThe facility must be destroyed, but the weapon must be neutralized first. Destroy the island's defenses, then use Volkov to assist our scientist in reaching the bio-research center. If either are killed before the weapon is neutralized, the mission is a failure.\\n\\nOnce the scientist completes his mission, destroy the base.": "\t\tBriefing: Радикали з наших військ викрали біологічну зброю й погрожують застосувати її проти Союзників. Зброя нестабільна й може знищити всіх.\\n\\nСпершу її потрібно знешкодити. Знищіть оборону острова й за допомогою Волкова проведіть науковця до центру біологічних досліджень. Якщо хтось із них загине до знешкодження зброї, місію буде провалено.\\n\\nЩойно науковець виконає завдання, знищіть базу."
+    }
+  },
+  "soviet-01": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 01:   Lesson in Blood": "Title: 01:   Кривавий урок"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A pitiful excuse for resistance has barricaded itself in this village.\\n\\nStalin has decided to make an example of them. Kill them all and destroy their homes. You will have Yak aircraft to use to teach these rebels a lesson.": "\t\tBriefing: Невеликий загін опору забарикадувався в селищі.\\n\\nСталін вирішив показово покарати повстанців. Знищіть загін та його укриття. Для цього вам надано літаки Як."
+    }
+  },
+  "soviet-02a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 02a: The Thin Red Line": "Title: 02a: Тонка червона лінія"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Tomorrow, the attack on Germany begins, but today, we must protect our facility from Allied attacks.\\n\\nKeep the Command Center intact at all costs, and destroy any Allied fortifications you might find.": "\t\tBriefing: Напад на Німеччину почнеться завтра. Сьогодні захистіть наш об’єкт від атак Союзників.\\n\\nЗа будь-яку ціну збережіть командний центр. Знищіть виявлені укріплення Союзників."
+    }
+  },
+  "soviet-02b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 02b: The Thin Red Line": "Title: 02b: Тонка червона лінія"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Tomorrow, the attack on Germany begins, but today, we must protect our facility from Allied attacks.\\n\\nKeep the Command Center intact at all costs, and destroy any Allied fortifications you might find.": "\t\tBriefing: Напад на Німеччину почнеться завтра. Сьогодні захистіть наш об’єкт від атак Союзників.\\n\\nЗа будь-яку ціну збережіть командний центр. Знищіть виявлені укріплення Союзників."
+    }
+  },
+  "soviet-03": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 03:   Covert cleanup": "Title: 03:   Таємна зачистка"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A spy who compromised the security of a northern sarin gas site has been traced back to Lund, Sweden, by Nadia's intelligence groups.\\n\\nHe has been marked for death and a squad of Soviet troops has been dispatched to to hunt him down.": "\t\tBriefing: Розвідка Наді вистежила шпигуна, який розкрив північний об’єкт із виробництва зарину. Він переховується у шведському Лунді.\\n\\nРадянський загін уже вирушив на його пошуки. Шпигуна наказано ліквідувати."
+    }
+  },
+  "soviet-04a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 04a: Behind the Lines": "Title: 04a: За лінією фронту"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Allied base in this region is proving to be problematic.\\n\\nYour mission is to take it out, so that we can move forces through this area.\\n\\nAs long as they have communications they will be able to call upon heavy reinforcements.\\n\\nDestroy their communications, and the Allies should be easy to remove.": "\t\tBriefing: База Союзників заважає просуванню наших військ. Знищіть її, щоб відкрити прохід.\\n\\nПоки ворог має зв’язок, він може викликати значне підкріплення. Знищіть засоби зв’язку, а тоді розгроміть решту сил."
+    }
+  },
+  "soviet-04b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 04b: Behind the Lines": "Title: 04b: За лінією фронту"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Allied base in this region is proving to be problematic.\\n\\nYour mission is to take it out so that we can move forces through this area.\\n\\nAs long as they have communications they will be able to call upon heavy reinforcements.\\n\\nDestroy their communications, and the Allies should be easy to remove.": "\t\tBriefing: База Союзників заважає просуванню наших військ. Знищіть її, щоб відкрити прохід.\\n\\nПоки ворог має зв’язок, він може викликати значне підкріплення. Знищіть засоби зв’язку, а тоді розгроміть решту сил."
+    }
+  },
+  "soviet-05": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 05:   Distant Thunder": "Title: 05:   Далекий грім"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Khalkis island contains a large quantity of ore that we need.\\n\\nThe Allies are well aware of our plans, and intend to establish their own base there. See to it that they fail.\\n\\nAdditionally, capture their radar center so we can track Allied activity in the area.": "\t\tBriefing: На острові Халкіс є великі поклади потрібної нам руди.\\n\\nСоюзники знають про наші плани й мають намір розгорнути там свою базу. Зірвіть їхні плани.\\n\\nЗахопіть їхній радар, щоб ми могли відстежувати їхні дії в цьому районі."
+    }
+  },
+  "soviet-06a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 06a: Bridge over the River Grotzny": "Title: 06a: Міст через річку Гротзні"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: There is a special cargo that needs to be transported to a nearby Soviet base in the northeast.\\n\\nMake sure the trucks reach their destination intact. Along the way, there is a bridge which the Allies have likely destroyed.\\n\\nUse the Naval options at your disposal. Our attack subs will make short work of any Allied boats you discover.": "\t\tBriefing: Доправте особливий вантаж до радянської бази на північному сході. Вантажівки мають дістатися туди неушкодженими.\\n\\nНа шляху є міст, який Союзники, ймовірно, уже зруйнували. Використовуйте надані морські сили. Наші ударні підводні човни швидко впораються з ворожими катерами."
+    }
+  },
+  "soviet-06b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 06b: Bridge over the River VizchGoi": "Title: 06b: Міст через річку Візчгой"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: There is a special cargo that needs to be transported to a nearby Soviet base in the northeast.\\n\\nMake sure the trucks reach their destination intact. Along the way, there is a bridge which the Allies have likely destroyed.\\n\\nUse the Naval options at your disposal. Our attack subs will make short work of any Allied boats you discover.": "\t\tBriefing: Доправте особливий вантаж до радянської бази на північному сході. Вантажівки мають дістатися туди неушкодженими.\\n\\nНа шляху є міст, який Союзники, ймовірно, уже зруйнували. Використовуйте надані морські сили. Наші ударні підводні човни швидко впораються з ворожими катерами."
+    }
+  },
+  "soviet-07": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 07:   Core of the Matter": "Title: 07:   Ядро проблеми"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Allies have infiltrated one of our nuclear reactors! They have tampered with the core so that a meltdown is imminent within 30 minutes. They must not succeed!\\n\\nEnter the base and find any remaining technicians. Guide them to the 4 coolant stations so they can activate them, then activate the main computer. The security systems have been armed so beware.\\n\\nKill any Allies you find.": "\t\tBriefing: Союзники проникли на об’єкт із ядерним реактором і пошкодили його активну зону. Вона розплавиться за 30 хвилин, якщо нічого не зробити.\\n\\nУвійдіть на базу й знайдіть техніків, які залишилися. Проведіть їх до чотирьох пунктів охолодження, щоб вони запустили систему, а потім активуйте головний комп’ютер. Стережіться ввімкнених систем охорони.\\n\\nЛіквідуйте виявлені ворожі сили."
+    }
+  },
+  "soviet-08a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 08a: Investigate Elba Island": "Title: 08a: Розвідати острів Ельба"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire.\\n\\nYou must ensure that the island ceases to be under Allied control. Destroy all Allied units on and around the island.\\n\\nThe local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.": "\t\tBriefing: Ми виявили діяльність Союзників на острові Ельба. Вони планують використати його як плацдарм для нападу на радянську імперію.\\n\\nЗнищіть усі їхні сили на острові й довкола нього, щоб припинити їхній контроль над ним.\\n\\nМісцеве населення допомагало Союзникам. Командування наказало покарати його смертю."
+    }
+  },
+  "soviet-08b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 08b: Investigate Elba Island": "Title: 08b: Розвідати острів Ельба"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We have detected Allied activity on Elba island. The Allies plan to use this island to stage an attack on the Soviet Empire.\\n\\nYou must ensure that the island ceases to be under Allied control. Destroy all Allied units on and around the island.\\n\\nThe local population has been aiding the Allies as well. There is only one punishment for helping the enemy - Death.": "\t\tBriefing: Ми виявили діяльність Союзників на острові Ельба. Вони планують використати його як плацдарм для нападу на радянську імперію.\\n\\nЗнищіть усі їхні сили на острові й довкола нього, щоб припинити їхній контроль над ним.\\n\\nМісцеве населення допомагало Союзникам. Командування наказало покарати його смертю."
+    }
+  },
+  "soviet-09": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 09:   Liability Elimination": "Title: 09:   Усунути загрозу"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Allied forces have intercepted and destroyed a convoy that carried parts for our secret weapon. One truck remains, but they have captured that last truck and its cargo.\\n\\nThis is not acceptable! You are to destroy that truck before the Allies leave the area with it.": "\t\tBriefing: Союзники перехопили й знищили колону, яка везла деталі нашої секретної зброї. Останню вантажівку разом із вантажем захоплено.\\n\\nЗнищіть її, перш ніж Союзники вивезуть вантаж із району."
+    }
+  },
+  "soviet-10": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 10:   Overseer": "Title: 10:   Наглядач"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: You must defend a Soviet convoy that is moving through Allied occupied territory. Using the new MIG jet and a compliment of Yaks, get the convoy through the area intact.\\n\\nBe careful -- your resources for this mission are very limited. If at least one truck makes it through to the other side, the mission will be a success.": "\t\tBriefing: Захистіть радянську колону, яка рухається територією під контролем Союзників. Використайте новий реактивний МіГ і загін літаків Як.\\n\\nВаші ресурси дуже обмежені. Для успіху щонайменше одна вантажівка має пройти через район."
+    }
+  },
+  "soviet-11a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 11a: Sunk Costs": "Title: 11a: На дно"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.": "\t\tBriefing: За даними розвідки, значна частина флоту Союзників зупиниться на місцевій базі для заправлення. Знищіть і флот, і базу. Стережіться далекобійних гармат крейсерів."
+    }
+  },
+  "soviet-11b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 11b: Sunk Costs": "Title: 11b: На дно"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: Intelligence indicates that a large portion of the Allied Naval Fleet will stop for refueling at a base in this area. Destroy the fleet and the base. Beware the long range of their cruisers.": "\t\tBriefing: За даними розвідки, значна частина флоту Союзників зупиниться на місцевій базі для заправлення. Знищіть і флот, і базу. Стережіться далекобійних гармат крейсерів."
+    }
+  },
+  "soviet-13a": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 13a: Capture the Chronosphere": "Title: 13a: Захопити Хроносферу"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We have another chance to capture the Chronosphere. Take out the Radar Domes to sever their link with the Chronosphere. Then capture it!": "\t\tBriefing: У нас є ще одна нагода захопити Хроносферу. Знищіть радари, щоб перервати їхній зв’язок із Хроносферою. Тоді захопіть її!"
+    }
+  },
+  "soviet-13b": {
+    "map.yaml": {
+      "Categories: Campaign": "Categories: Кампанія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: 13b: Capture the Chronosphere": "Title: 13b: Захопити Хроносферу"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: We have another chance to capture the Chronosphere. Take out the Radar Domes to sever their link with the Chronosphere. Then capture it!": "\t\tBriefing: У нас є ще одна нагода захопити Хроносферу. Знищіть радари, щоб перервати їхній зв’язок із Хроносферою. Тоді захопіть її!"
+    }
+  },
+  "soviet-soldier-volkov-n-chitzkoi": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Soviet Soldier Volkov & Chitzkoi": "Title: Радянський боєць Волков і Чіцкой"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: The Allies have stolen a new armor plating from us. With it, they can make structures nearly invulnerable. Their processing plant must be destroyed.\\n\\nFor this critical mission, we are allowing you access to Soldier Volkov. Use him and his cybernetic dog to sabotage the Allied control center, allowing our units in the southeast access to the alloy facility.\\n\\nThe mission is a success when Volkov destroys the control center, and our units destroy the alloy facility.\\n": "\t\tBriefing: Союзники викрали нову броню, яка робить споруди майже невразливими. Знищіть їхній завод із виробництва цього сплаву.\\n\\nВолков і його кібернетичний пес мають вивести з ладу командний центр Союзників. Це відкриє вашим військам шлях до заводу з південного сходу.\\n\\nДля успіху Волков має знищити центр, а решта військ — завод."
+    }
+  },
+  "survival01": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Survival 01": "Title: Виживання 01"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: LANDCOM 66 HQS.\\nTOP SECRET.\\nTO: FIELD COMMANDER A34\\n\\nSOVIETS HAVE LAUNCHED HEAVY ATTACKS ON OUR POSITION.\\n SURVIVE AND HOLD THE BASE UNTIL OUR FRENCH ALLIES ARRIVE.\\n\\nCONFIRMATION CODE 5593.\\n\\nTRANSMISSION ENDS.": "\t\tBriefing: ШТАБ СУХОПУТНОГО КОМАНДУВАННЯ № 66. ЦІЛКОМ ТАЄМНО. ПОЛЬОВОМУ КОМАНДИРУ A34.\\n\\nРАДЯНСЬКІ ВІЙСЬКА АТАКУЮТЬ НАШІ ПОЗИЦІЇ. УТРИМАЙТЕ БАЗУ ДО ПРИБУТТЯ ФРАНЦУЗЬКОГО ПІДКРІПЛЕННЯ.\\n\\nКОД ПІДТВЕРДЖЕННЯ 5593. КІНЕЦЬ ПЕРЕДАЧІ."
+    }
+  },
+  "survival02": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl",
+      "Title: Survival 02": "Title: Виживання 02"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: INCOMING REPORT:\\n\\nCommander! The Soviets have rendered our forces useless...\\nReports indicate Soviet reinforcements are coming to finish us off... The situation looks bleak...\\n": "\t\tBriefing: ВХІДНЕ ПОВІДОМЛЕННЯ\\n\\nКомандире! Радянські війська вивели з ладу наші сили…\\n\\nЗа даними розвідки, вони вже надсилають підкріплення, щоб остаточно нас розгромити. Ситуація вкрай важка."
+    }
+  },
+  "top-o-the-world": {
+    "map.yaml": {
+      "Categories: Mission": "Categories: Місія",
+      "FluentMessages: ra|fluent/lua.ftl, ra|fluent/campaign.ftl, map.ftl": "FluentMessages: ukraine|fluent/ra/lua.ftl, ukraine|fluent/ra/campaign.ftl, map.ftl",
+      "Title: Top o' the World": "Title: На вершині світу"
+    },
+    "rules.yaml": {
+      "\t\tBriefing: A critical cargo held in this supply truck must reach the waystation atop the mountain. The way is blocked by Allied squads, but do not let that deter you -- the cargo must reach its destination.\\n\\nThe onset of nightfall has brought sub-zero temperatures with it. The Allies are prepared for these conditions -- our units are not. The life expectancy of your troops in these extremes is limited. Infantry may last 12 minutes, while vehicles could last for up to 36 minutes. You have little time. Go.\\n": "\t\tBriefing: Вантажівка з важливим вантажем має дістатися пункту на вершині гори. Шлях перекрили загони Союзників. Пробийтеся крізь них і доправте вантаж.\\n\\nЗ настанням ночі температура впала нижче нуля. Союзники до цього підготувалися, а наші підрозділи — ні. Піхота витримає до 12 хвилин, техніка — до 36. Поспішайте."
+    }
+  }
+}

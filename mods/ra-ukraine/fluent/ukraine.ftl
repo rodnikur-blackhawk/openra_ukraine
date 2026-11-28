@@ -1,228 +1,220 @@
 ## Red Alert: Ukraine
-mod-title-ukraine = Red Alert: Ukraine
-mod-windowtitle-ukraine = OpenRA - Red Alert: Ukraine
+
+mod-title-ukraine = Red Alert: Україна
+mod-windowtitle-ukraine = OpenRA — Red Alert: Україна
 
 faction-ukraine-zsu =
-    .description = Ukraine: Drone Warfare
-     Kamikaze drones on land, at sea and in the air
-     Special Ability: Storm Shadow
-     Special Ability: Mi-8 Air Assault
-     Special Unit: Lyutyi Kamikaze Drone
-     Special Unit: UAV Operator (FPV drones)
-     Special Unit: Ratel S, Sea Baby
-     Special Unit: Bayraktar TB2
-     Superweapons: Flamingo, Pokrova EW
-
-## Ukraine (Allied sub-faction): Armed Forces of Ukraine equipment
-## Descriptions follow the stock Red Alert style: a short role line,
-## then what the unit is strong and weak against.
+    .description =
+        Україна: війна дронів
+        Дрони-камікадзе на землі, на морі й у повітрі
+        Особливі можливості: удар Storm Shadow, десант на Мі-8
+        Особливі юніти: «Лютий», оператор БПЛА, «Ратель С», Sea Baby, Bayraktar TB2
+        Надзброя: «Фламінго», комплекс РЕБ «Покрова»
 
 actor-btr4 =
-    .name = BTR-4 Bucephalus
+    .name = БТР-4 «Буцефал»
     .description =
-    Fast infantry transport with an autocannon.
-      Strong vs Infantry and Light armor
-      Weak vs Tanks and Aircraft
+        Швидкий бронетранспортер з автоматичною гарматою.
+          Сильний проти піхоти й легкої бронетехніки
+          Слабкий проти танків і авіації
 
 actor-gepard =
-    .name = Gepard
+    .name = «Гепард»
     .description =
-    Mobile unit with twin anti-aircraft cannons.
-      Strong vs Aircraft, Infantry and Light armor
-      Weak vs Tanks
+        Самохідна зенітна установка зі спареними гарматами.
+          Сильна проти авіації, піхоти й легкої бронетехніки
+          Слабка проти танків
 
 actor-bulat =
-    .name = T-64BM Bulat
-    .generic-name = Tank
+    .name = Т-64БМ «Булат»
+    .generic-name = Танк
     .description =
-    Ukrainian Main Battle Tank with reactive armor.
-      Strong vs Vehicles
-      Weak vs Infantry and Aircraft
+        Український основний бойовий танк із динамічним захистом.
+          Сильний проти техніки
+          Слабкий проти піхоти й авіації
 
 actor-oplot =
-    .name = T-84 Oplot
-    .generic-name = Tank
+    .name = Т-84 «Оплот»
+    .generic-name = Танк
     .description =
-    Heavy tank with an anti-aircraft machine gun.
-      Strong vs Vehicles, Infantry and Aircraft
-      Weak vs Artillery
+        Важкий танк із зенітним кулеметом.
+          Сильний проти техніки, піхоти й авіації
+          Слабкий проти артилерії
 
 actor-vilkha =
-    .name = Vilkha MLRS
+    .name = РСЗВ «Вільха»
     .description =
-    Long-range guided rocket artillery.
-      Strong vs Infantry, Buildings and Light armor
-      Weak vs Tanks and Aircraft
+        Далекобійна артилерія з керованими ракетами.
+          Сильна проти піхоти, споруд і легкої бронетехніки
+          Слабка проти танків і авіації
 
 actor-bohdana =
-    .name = 2S22 Bohdana
+    .name = 2С22 «Богдана»
     .description =
-    Long-range wheeled artillery.
-      Strong vs Infantry, Buildings and Light armor
-      Weak vs Tanks and Aircraft
+        Далекобійна колісна артилерія.
+          Сильна проти піхоти, споруд і легкої бронетехніки
+          Слабка проти танків і авіації
 
 actor-ratel =
-    .name = Ratel S
+    .name = «Ратель С»
     .description =
-    Remote-controlled unmanned ground kamikaze drone.
-    Detonates on contact.
-    Destroys buildings in one to three hits, depending on their health.
-      Strong vs Vehicles and Buildings
-      Weak vs Infantry and Aircraft
-      Special Ability: Kamikaze
+        Дистанційно керований наземний дрон-камікадзе.
+        Вибухає при контакті. Руйнує споруди за одне—три влучання,
+        залежно від їхньої міцності.
+          Сильний проти техніки й споруд
+          Слабкий проти піхоти й авіації
+          Особлива можливість: самопідрив
 
 actor-tb2 =
     .name = Bayraktar TB2
     .description =
-    Slow combat drone with guided missiles.
-    Jams enemy radar.
-    Can detect cloaked units and submarines.
-      Strong vs Tanks and Vehicles
-      Weak vs Infantry and Aircraft
+        Повільний ударний БПЛА з керованими ракетами.
+        Глушить ворожі радари. Виявляє замасковані юніти й підводні човни.
+          Сильний проти танків та іншої техніки
+          Слабкий проти піхоти й авіації
 
 actor-f16 =
     .name = F-16 Fighting Falcon
     .description =
-    Fast air superiority fighter
-    with long-range air-to-air missiles.
-      Strong vs Aircraft
-      Weak vs Ground units
+        Швидкий винищувач-перехоплювач
+        із далекобійними ракетами «повітря — повітря».
+          Сильний проти авіації
+          Слабкий проти наземних цілей
 
 actor-lyutyi =
-    .name = Lyutyi
+    .name = «Лютий»
     .description =
-    Slow long-range kamikaze drone.
-    Can only be used once.
-    Direct hits destroy ground vehicles. A full-health Mammoth Tank survives with 25% health.
-      Strong vs Buildings, Infantry and Vehicles
-      Weak vs Anti-Air
-      Special Ability: Kamikaze
+        Повільний далекобійний дрон одноразового застосування.
+        Пряме влучання знищує наземну техніку. Танк «Мамонт»
+        із повним запасом міцності після влучання зберігає 25 %.
+          Сильний проти споруд, піхоти й техніки
+          Слабкий проти ППО
+          Особлива можливість: самопідрив
 
 actor-mi8 =
-    .name = Mi-8 Transport Helicopter
+    .name = Транспортний гелікоптер Мі-8
 
 actor-seababy =
     .name = Sea Baby
     .description =
-    Fast naval drone packed with explosives.
-      Strong vs Naval units and Naval yards
-      Weak vs Ground units and Aircraft
-      Special Ability: Kamikaze
+        Швидкий морський дрон із вибухівкою.
+          Сильний проти кораблів і верфей
+          Слабкий проти наземних цілей і авіації
+          Особлива можливість: самопідрив
 
-actor-bulat-husk-name = Husk (T-64BM Bulat)
-actor-oplot-husk-name = Husk (T-84 Oplot)
-actor-tb2-husk-name = Bayraktar TB2
-actor-f16-husk-name = F-16 Fighting Falcon
-actor-lyutyi-husk-name = Lyutyi
-actor-mi8-husk-name = Mi-8 Transport Helicopter
+actor-bulat-husk-name = Підбитий Т-64БМ «Булат»
+actor-oplot-husk-name = Підбитий Т-84 «Оплот»
+actor-tb2-husk-name = Збитий Bayraktar TB2
+actor-f16-husk-name = Збитий F-16 Fighting Falcon
+actor-lyutyi-husk-name = Збитий «Лютий»
+actor-mi8-husk-name = Збитий транспортний Мі-8
 
 actor-uavop =
-    .name = UAV Operator
+    .name = Оператор БПЛА
     .description =
-    Anti-infantry unit with FPV drones.
-      Strong vs Infantry, Light armor and Tanks
-      Weak vs Aircraft and Structures
+        Піхотинець, озброєний FPV-дронами.
+          Сильний проти піхоти, легкої бронетехніки й танків
+          Слабкий проти авіації та споруд
 
 actor-stinger-trooper =
-    .name = Stinger Trooper
+    .name = Ракетометник «Стінгер»
     .description =
-    Anti-air infantry equipped with Stinger missiles.
-      Strong vs Aircraft
-      Weak vs Ground units
+        Піхотинець ППО з переносним комплексом «Стінгер».
+          Сильний проти авіації
+          Слабкий проти наземних цілей
 
 actor-gur =
-    .name = HUR Agent
+    .name = Агент ГУР
     .description =
-    Elite agent with an assault rifle.
-    Steals enemy credits.
-    Hijacks enemy vehicles.
-      Strong vs Infantry
-      Weak vs Vehicles and Aircraft
-      Special Ability: Stealth
+        Елітний агент зі штурмовою гвинтівкою.
+        Викрадає кошти й захоплює ворожу техніку.
+          Сильний проти піхоти
+          Слабкий проти техніки й авіації
+          Особлива можливість: маскування
 
 ## Structures
+
 actor-barr-ukraine =
-    .name = Ukrainian Barracks
+    .name = Українські казарми
 
 actor-spen-ukraine =
-    .name = Naval Base
-    .description =
-    Produces and repairs ships
-    and transports.
+    .name = Морська база
+    .description = Будує й ремонтує кораблі та транспорти.
 
 actor-stek-ukraine =
-    .name = Ukrainian Tech Center
-    .description =
-    Provides Ukrainian advanced technologies.
+    .name = Український техцентр
+    .description = Відкриває доступ до передових українських технологій.
 
 actor-dbnk =
-    .name = Drone Bunker
+    .name = Бункер дронів
     .description =
-    Anti-Infantry base defense.
-    Can detect cloaked units.
-      Strong vs Infantry and Light armor
-      Weak vs Tanks and Aircraft
+        Споруда для оборони бази від піхоти.
+        Виявляє замасковані юніти.
+          Сильний проти піхоти й легкої бронетехніки
+          Слабкий проти танків і авіації
 
 actor-stugna =
-    .name = Stugna-P ATGM Position
+    .name = Позиція ПТРК «Стугна-П»
     .description =
-    Anti-Tank base defense.
-    Requires power to operate.
-    Can detect cloaked units.
-      Strong vs Vehicles
-      Weak vs Infantry and Aircraft
+        Протитанкова оборонна споруда.
+        Потребує електроенергії. Виявляє замасковані юніти.
+          Сильна проти техніки
+          Слабка проти піхоти й авіації
 
 actor-mazepa =
-    .name = Corvette "Hetman Ivan Mazepa"
+    .name = Корвет «Гетьман Іван Мазепа»
     .description =
-    Multi-role warship with cruise missiles.
-    Can detect submarines.
-      Strong vs Buildings, Naval units and Aircraft
-      Weak vs Tanks
+        Багатоцільовий корабель із крилатими ракетами.
+        Виявляє підводні човни.
+          Сильний проти споруд, флоту й авіації
+          Слабкий проти танків
 
 ## Superweapons
+
 actor-flamingo =
-    .name = Flamingo Launch Position
+    .name = Пусковий майданчик «Фламінго»
     .description =
-    Provides a cruise missile strike.
-    Requires power to operate.
-    Maximum of three can be build.
-      Special Ability: Flamingo Strike
-    .power-name = Flamingo Strike
-    .power-description = Launches a cruise missile that devastates
-     a small area at the target location.
+        Дає змогу завдати удару крилатою ракетою.
+        Потребує електроенергії. Можна збудувати до трьох майданчиків.
+          Особлива можливість: удар «Фламінго»
+    .power-name = Удар «Фламінго»
+    .power-description =
+        Запускає крилату ракету, яка вражає
+        невелику ділянку навколо вибраної цілі.
 
 actor-pokrova =
-    .name = Pokrova EW Station
+    .name = Комплекс РЕБ «Покрова»
     .description =
-    Strategic electronic warfare complex.
-    Maximum of one can be built.
-      Special Ability: EW Field (jams enemy radar and cloaks friendly units for 15 sec)
-    .power-name = Pokrova EW Field
-    .power-description = Jams enemy units in an area and hides
-     your units from enemy sensors.
+        Стратегічний комплекс радіоелектронної боротьби.
+        Можна збудувати лише один.
+          Особлива можливість: поле РЕБ (на 15 с глушить ворожі радари й маскує союзні юніти)
+    .power-name = Поле РЕБ «Покрова»
+    .power-description =
+        Створює перешкоди для ворожих юнітів у вибраній зоні
+        й приховує ваші юніти від ворожих сенсорів.
 
-actor-pokrova-field-name = EW Field
+actor-pokrova-field-name = Поле РЕБ
 
 actor-afld-ukraine-zsu =
-    .name = Ukrainian Airfield
+    .name = Український аеродром
     .description =
-    Produces and reloads aircraft.
-    Launches Lyutyi drones from its catapult.
-      Special Ability: Mi-8 Air Assault
-      Special Ability: Storm Shadow
-    .power-name = Storm Shadow
-    .power-description = Launches a precision cruise missile
-     that destroys a single target.
-    .heliassault-name = Mi-8 Air Assault
-    .heliassault-description = Two Mi-8 helicopters land a squad
-     of infantry at the target location.
+        Виробляє та переозброює авіацію.
+        Запускає дрони «Лютий» з катапульти.
+          Особливі можливості: десант на Мі-8 і удар Storm Shadow
+    .power-name = Удар Storm Shadow
+    .power-description =
+        Запускає високоточну крилату ракету,
+        яка знищує одну ціль.
+    .heliassault-name = Десант на Мі-8
+    .heliassault-description =
+        Два гелікоптери Мі-8 висаджують
+        загін піхоти у вибраному місці.
 
-actor-heliassault-marker-name = Air Assault Landing Zone
+actor-heliassault-marker-name = Зона висадки десанту
 
-notification-flamingo-prepping = Flamingo missile preparing.
-notification-flamingo-ready = Flamingo missile ready.
-notification-flamingo-launch-detected = Cruise missile launch detected.
-notification-pokrova-charging = Pokrova EW station charging.
-notification-pokrova-ready = Pokrova EW field ready.
-notification-heliassault-launched = Air assault helicopters on the way.
+notification-flamingo-prepping = Ракета «Фламінго» готується до запуску.
+notification-flamingo-ready = Ракета «Фламінго» готова до запуску.
+notification-flamingo-launch-detected = Виявлено пуск крилатої ракети.
+notification-pokrova-charging = Комплекс РЕБ «Покрова» готується до активації.
+notification-pokrova-ready = Поле РЕБ «Покрова» готове.
+notification-heliassault-launched = Десантні гелікоптери вже в дорозі.

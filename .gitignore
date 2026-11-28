@@ -4,7 +4,11 @@
 !/.gitignore
 !/README.md
 !/INSTALL.md
-!/RedAlert-Ukraine.cmd
+!/CHANGELOG.md
+!/RedAlert-Ukraine.exe
+!/launcher/
 !/mods/
 /mods/*
 !/mods/ra-ukraine/
+!/mods/ra-ukraine-content/
+/launcher/*.res

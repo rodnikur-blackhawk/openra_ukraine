@@ -19,3 +19,11 @@ World:
 ^Building:
 	DamageMultiplier@SHELLMAP:
 		Modifier: 0
+
+^Wall:
+	-Crushable:
+	DamageMultiplier@SHELLMAP:
+		Modifier: 0
+
+BRIK:
+	-Crushable:

@@ -122,6 +122,7 @@ Cursors:
 
 Chrome:
 	ra|chrome.yaml
+	ukraine|chrome.yaml
 
 Assemblies: OpenRA.Mods.Common.dll, OpenRA.Mods.Cnc.dll, mods/ra-ukraine/OpenRA.Mods.Ukraine.dll
 

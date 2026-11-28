@@ -1,8 +1,8 @@
-# OpenRA — Red Alert: Україна
+# Red Alert: Ukraine - OpenRA Edition
 
 Мод для OpenRA `release-20250330` додає українську фракцію до Red Alert. Українська локалізація вмикається автоматично під час запуску мода. Вона охоплює меню, налаштування, редактор мап, підказки, сповіщення, описи юнітів усіх фракцій та кампанії Red Alert.
 
-Скопіюйте до теки `OpenRA/mods` обидва пакети, `ra-ukraine` і `ra-ukraine-content`, та запустіть мод через `RedAlert-Ukraine.cmd` або з параметром `Game.Mod=ra-ukraine`. [Докладне встановлення](INSTALL.md)
+Скопіюйте до теки `OpenRA/mods` обидва пакети, `ra-ukraine` і `ra-ukraine-content`, та запустіть мод через `RedAlert-Ukraine.exe` або з параметром `Game.Mod=ra-ukraine`. [Докладне встановлення](INSTALL.md)
 
 ## Локалізація
 
@@ -11,3 +11,13 @@
 - `fluent/maps/mission-text.json` містить переклади назв, брифінгів і окремих рядків сценаріїв. Мод застосовує їх під час читання штатних мап. Збереження та повтори, створені до локалізації на відповідних місіях, можуть посилатися на старий ідентифікатор мапи. Ролики, написи в графіці та назви сторонніх мап зберігають мову джерела.
 
 Каталоги рушія й кампаній та конфігурація встановлювача походять з [OpenRA release-20250330](https://github.com/OpenRA/OpenRA/tree/release-20250330) і поширюються за [GPL-3.0-or-later](mods/ra-ukraine/fluent/COPYING.OpenRA).
+
+
+## Збірка лаунчера для Windows x64
+
+З кореня репозиторію, з установленим Zig 0.15.2:
+
+```sh
+zig rc /fo launcher/RedAlert-Ukraine.res launcher/RedAlert-Ukraine.rc
+zig cc -target x86_64-windows-gnu -Os -Wl,--subsystem,windows -s -o RedAlert-Ukraine.exe launcher/RedAlert-Ukraine.c launcher/RedAlert-Ukraine.res -luser32
+```

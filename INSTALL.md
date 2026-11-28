@@ -81,7 +81,7 @@
    ```
    OpenRA\
      RedAlert.exe
-     RedAlert-Ukraine.cmd     <- ярлик запуску мода
+     RedAlert-Ukraine.exe     <- лаунчер мода для Windows x64
      mods\
        ra\                    <- звичайний Red Alert (не змінюється)
        ra-ukraine\            <- цей мод
@@ -92,7 +92,7 @@
 
 ## Запуск
 
-- Двічі клацніть **`RedAlert-Ukraine.cmd`** у теці OpenRA.
+- Двічі клацніть **`RedAlert-Ukraine.exe`** у теці OpenRA.
 - Або створіть ярлик на `RedAlert.exe` і в полі «Об'єкт» додайте в кінці ` Game.Mod=ra-ukraine`, наприклад:
   `"C:\Program Files\OpenRA\RedAlert.exe" Game.Mod=ra-ukraine`
 
@@ -106,7 +106,7 @@
 
 ## Видалення
 
-Видаліть теки `mods\ra-ukraine` і `mods\ra-ukraine-content` та файл `RedAlert-Ukraine.cmd`. Звичайний Red Alert і ваші налаштування залишаться без змін.
+Видаліть теки `mods\ra-ukraine` і `mods\ra-ukraine-content` та файл `RedAlert-Ukraine.exe`. Звичайний Red Alert і ваші налаштування залишаться без змін.
 
 ## Якщо щось не працює
 
@@ -125,8 +125,8 @@
 
 1. Make sure stock Red Alert runs in OpenRA (its game content must be installed).
 2. Extract the archive into the OpenRA folder, so that `mods\ra-ukraine` and `mods\ra-ukraine-content` sit next to `mods\ra`.
-3. Start the mod with `RedAlert-Ukraine.cmd`, or run `RedAlert.exe Game.Mod=ra-ukraine`.
-4. To uninstall, delete `mods\ra-ukraine`, `mods\ra-ukraine-content`, and `RedAlert-Ukraine.cmd`.
+3. Start the mod with `RedAlert-Ukraine.exe`, or run `RedAlert.exe Game.Mod=ra-ukraine`.
+4. To uninstall, delete `mods\ra-ukraine`, `mods\ra-ukraine-content`, and `RedAlert-Ukraine.exe`.
 
 All multiplayer participants need the same mod version.
 

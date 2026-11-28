@@ -217,38 +217,54 @@ APC:
 	Buildable:
 		Prerequisites: ~!vehicles.ukraine, ~techlevel.low
 	RenderSprites:
-		Image: btr152
+		FactionImages:
+			soviet: btr152
+			russia: btr152
+	GrantConditionOnFaction@BTR152:
+		Condition: btr152
+		Factions: soviet, russia
 	Mobile:
 		Locomotor: wheeled
 	Armament:
+		RequiresCondition: !btr152
+	Armament@BTR152:
+		Name: secondary
+		Weapon: M60mg
 		LocalOffset: 367,0,480
 		FireDelay: 2
+		MuzzleSequence: muzzle
+		RequiresCondition: btr152
 	WithMuzzleOverlay:
+		RequiresCondition: !btr152
+	WithMuzzleOverlay@BTR152:
 		IgnoreOffset: true
+		RequiresCondition: btr152
 	WithAttackAnimation:
+		Armament: secondary
 		Sequence: fire
+		RequiresCondition: btr152
 	Cargo:
 		LoadedCondition: btr152-passenger
 	WithFacingSpriteBody@BTR152CREW1:
 		Name: btr152-crew-1
 		Sequence: passengers-1
-		RequiresCondition: btr152-passenger == 1
+		RequiresCondition: btr152 && btr152-passenger == 1
 	WithFacingSpriteBody@BTR152CREW2:
 		Name: btr152-crew-2
 		Sequence: passengers-2
-		RequiresCondition: btr152-passenger == 2
+		RequiresCondition: btr152 && btr152-passenger == 2
 	WithFacingSpriteBody@BTR152CREW3:
 		Name: btr152-crew-3
 		Sequence: passengers-3
-		RequiresCondition: btr152-passenger == 3
+		RequiresCondition: btr152 && btr152-passenger == 3
 	WithFacingSpriteBody@BTR152CREW4:
 		Name: btr152-crew-4
 		Sequence: passengers-4
-		RequiresCondition: btr152-passenger == 4
+		RequiresCondition: btr152 && btr152-passenger == 4
 	WithFacingSpriteBody@BTR152CREW5:
 		Name: btr152-crew-5
 		Sequence: passengers-5
-		RequiresCondition: btr152-passenger == 5
+		RequiresCondition: btr152 && btr152-passenger == 5
 
 FTRK:
 	Buildable:

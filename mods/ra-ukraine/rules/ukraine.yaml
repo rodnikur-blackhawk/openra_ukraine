@@ -26,10 +26,12 @@ BTR4:
 		TurnSpeed: 28
 		Offset: -185,0,0
 	Armament:
+		-RequiresCondition:
 		FireDelay: 0
 		Weapon: 30mm.ZTM
 		LocalOffset: 403,-47,356
 		MuzzleSequence: muzzle
+	-Armament@BTR152:
 	-AttackFrontal:
 	AttackTurreted:
 	WithSpriteTurret:
@@ -45,6 +47,12 @@ BTR4:
 		PauseOnCondition: notmobile
 	RenderSprites:
 		Image: btr4
+		-FactionImages:
+	-GrantConditionOnFaction@BTR152:
+	WithMuzzleOverlay:
+		-RequiresCondition:
+		IgnoreOffset: true
+	-WithMuzzleOverlay@BTR152:
 	-WithAttackAnimation:
 	Cargo:
 		-LoadedCondition:

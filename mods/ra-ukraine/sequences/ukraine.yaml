@@ -4,6 +4,27 @@
 # (it would land on the hull); bulat/oplot/gepard turrets also have a dark rim like the
 # stock Light Tank turret (tools/ukraine-sprites/outline_turret.py).
 
+# Disabled BTR-152 overlays still load their idle bounds on the stock APC.
+apc:
+	fire:
+		Facings: 32
+		UseClassicFacings: True
+	passengers-1:
+		Facings: 32
+		UseClassicFacings: True
+	passengers-2:
+		Facings: 32
+		UseClassicFacings: True
+	passengers-3:
+		Facings: 32
+		UseClassicFacings: True
+	passengers-4:
+		Facings: 32
+		UseClassicFacings: True
+	passengers-5:
+		Facings: 32
+		UseClassicFacings: True
+
 btr152:
 	Defaults:
 		Filename: btr152.shp

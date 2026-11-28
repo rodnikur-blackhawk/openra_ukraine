@@ -1,0 +1,21 @@
+Player:
+	-ConquestVictoryConditions:
+	LobbyPrerequisiteCheckbox@GLOBALBOUNTY:
+		Enabled: False
+		Locked: True
+
+World:
+	-CrateSpawner:
+	-SpawnStartingUnits:
+	-MapStartingLocations:
+	-StartGameNotification:
+	MusicPlaylist:
+		BackgroundMusic: intro
+		AllowMuteBackgroundMusic: true
+		DisableWorldSounds: true
+	LuaScript:
+		Scripts: ukraine-shellmap.lua
+
+^Building:
+	DamageMultiplier@SHELLMAP:
+		Modifier: 0

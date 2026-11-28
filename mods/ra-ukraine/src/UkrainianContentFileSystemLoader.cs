@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
 using System.Text;
 using System.Text.Json;
 using OpenRA;
@@ -60,7 +61,8 @@ namespace OpenRA.Mods.Ukraine
 			}
 
 			public string Name => stock.Name;
-			public IEnumerable<string> Contents => stock.Contents;
+			// The engine randomly picks among shellmaps it discovers.
+			public IEnumerable<string> Contents => stock.Contents.Where(filename => Path.GetFileNameWithoutExtension(filename) != "desert-shellmap");
 			public bool Contains(string filename) => stock.Contains(filename);
 			public Stream GetStream(string filename) => stock.GetStream(filename);
 

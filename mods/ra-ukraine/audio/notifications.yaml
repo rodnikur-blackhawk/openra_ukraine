@@ -1,8 +1,11 @@
-# Imported WAVs are selected only for the Ukraine faction.
+# Imported WAVs are selected only for the Ukraine and Russia factions.
+# The Russia EVA uses the Russian R.G. MVO dub from audio/russia.
 Speech:
 	Prefixes:
 		ukraine: ua_eva_
+		russia: ru_eva_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: EnemyDetected,StartGame,UnitStolen
 	DisableVariants: EnemyDetected,StartGame,UnitStolen

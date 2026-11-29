@@ -1,95 +1,120 @@
 # Imported responses use the original sound pools with Ukrainian variants.
+# The Russia faction uses the Russian R.G. MVO dub from audio/russia (Soviet .r0x variants).
 
 GenericVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .v01.wav,.v03.wav
+		russia: .r01.wav,.r03.wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 VehicleVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .v00.wav,.v02.wav
+		russia: .r00.wav,.r02.wav
 
 EngineerVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 MedicVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 MechanicVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 SpyVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 ThiefVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Action,Die,Burned,Zapped
 	DisableVariants: Action,Die,Burned,Zapped
 
 ShokVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 CivilianMaleVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 CivilianFemaleVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 EinsteinVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped
 
 StavrosVoice:
 	Prefixes:
 		ukraine: ua_unt_
+		russia: ru_unt_
 	Variants:
 		ukraine: .wav
+		russia: .wav
 	DisablePrefixes: Die,Burned,Zapped
 	DisableVariants: Die,Burned,Zapped

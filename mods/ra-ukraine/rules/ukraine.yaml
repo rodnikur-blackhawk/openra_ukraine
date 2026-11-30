@@ -321,6 +321,39 @@ GUR:
 		Types: Veterancy
 		Prerequisites: barracks.upgraded
 
+RECON.SABOTEUR:
+	Inherits: THF
+	Buildable:
+		Prerequisites: ~barr, dome, ~faction.russia, ~techlevel.medium
+		Description: actor-recon-saboteur.description
+	Tooltip:
+		Name: actor-recon-saboteur.name
+	Mobile:
+		PauseOnCondition: knife-cooldown
+	Armament:
+		Weapon: SaboteurKnife
+		ReloadingCondition: knife-cooldown
+	AttackLeap:
+		Voice: Move
+		LeapCondition: knife-leap
+		PauseOnCondition: knife-leap || knife-cooldown
+	AutoTarget:
+		InitialStance: HoldFire
+	AutoTargetPriority@INFANTRY:
+		ValidTargets: Infantry
+	AttackMove:
+		Voice: Move
+	WithInfantryBody:
+		IdleSequences: stand
+		DefaultAttackSequence: knife
+		RequiresCondition: !knife-leap && !parachute
+	WithInfantryBody@LEAP:
+		MoveSequence: leap
+		StandSequences: leap
+		RequiresCondition: knife-leap && !parachute
+	RenderSprites:
+		Image: reconsab
+
 # --- Aircraft (Airfield) ---------------------------------------------------
 
 TB2:

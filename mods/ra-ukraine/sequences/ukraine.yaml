@@ -346,6 +346,38 @@ uavop:
 	icon:
 		Filename: uavopicon.shp
 
+reconsab:
+	Inherits: thf
+	Defaults:
+		Filename: reconsab.shp
+	idle:
+		Start: 0
+		Length: 1
+		Facings: 8
+	knife:
+		Start: 56
+		Length: 6
+		Facings: 8
+		Tick: 45
+	leap:
+		Start: 58
+		Stride: 6
+		Facings: 8
+	die1:
+		Start: 104
+	die2:
+		Start: 104
+	die3:
+		Start: 104
+	die4:
+		Start: 104
+		Length: 8
+	die5:
+		Start: 104
+		Length: 8
+	icon:
+		Filename: reconsabicon.shp
+
 gur:
 	Defaults:
 		Filename: gur.shp

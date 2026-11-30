@@ -102,6 +102,9 @@ CRATE:
 # (unit production for Ukrainian bots: separate modules in rules/ukraine.yaml)
 
 Player:
+	ProvidesPrerequisite@RUSSIAFACTION:
+		Prerequisite: faction.russia
+		Factions: russia
 	BaseBuilderBotModule@rush:
 		BarracksTypes: barr,tent,barr.ukraine
 		ProductionTypes: barr,tent,weap,barr.ukraine
@@ -329,7 +332,19 @@ E4:
 
 THF:
 	Buildable:
-		Prerequisites: ~barr, dome, ~!infantry.ukraine, ~techlevel.medium
+		Prerequisites: ~barr, dome, ~!infantry.ukraine, ~!faction.russia, ~techlevel.medium
+	GrantConditionOnPrerequisite@RUSSIANTHIEFVOICE:
+		Prerequisites: faction.russia
+		Condition: thief-voice-russia
+	Voiced:
+		RequiresCondition: !thief-voice-russia
+	Voiced@RUSSIA:
+		VoiceSet: RussianThiefVoice
+		RequiresCondition: thief-voice-russia
+	Captures:
+		Voice: VehicleAction
+	Passenger:
+		Voice: VehicleAction
 
 # --- changes to structures.yaml
 

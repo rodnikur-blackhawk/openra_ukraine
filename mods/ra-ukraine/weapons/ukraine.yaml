@@ -226,6 +226,11 @@ SeaBabyCharge:
 		ValidTargets: Water
 		ImpactActors: false
 
+SaboteurKnife:
+	Inherits: DogJaw
+	Range: 1c512
+	-Report:
+
 FPV.Drone:
 	ValidTargets: Ground, Water, GroundActor, WaterActor, Trees
 	ReloadDelay: 60

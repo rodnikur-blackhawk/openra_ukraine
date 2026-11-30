@@ -1,5 +1,14 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.5
+
+- Replaced the Russia faction's Thief in the build menu with a Recon Saboteur. The unit retains stealth, infiltration and vehicle capture, and can lunge at infantry with a knife that deals Attack Dog damage.
+- Removed the UAV operator's muzzle flash from standing and prone drone-launch animations.
+
+## 1.5.4
+
+- The Thief uses Russian acknowledgments when boarding or capturing vehicles for the Russia faction.
+
 ## 1.5.3
 
 - The HUR Agent now uses the regular Thief acknowledgments when boarding or capturing a vehicle.

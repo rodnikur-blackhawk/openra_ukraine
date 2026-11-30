@@ -3,11 +3,12 @@
 ## 1.5.5
 
 - Replaced the Russian faction's Thief in the build menu with the Recon Saboteur. The unit retains stealth, infiltration and vehicle capture, attacks infantry at close range with a knife that deals Attack Dog damage, and detects cloaked units and mines within four cells.
-- Reworked the Recon Saboteur's eight-direction sprite with a smaller navy knit cap, a rectangular backpack, a knife, player-colored uniforms, and standard infantry death animations. Updated the knife cameo to match the stock OpenRA infantry style and revised the Ukrainian tooltip.
+- Reworked the Recon Saboteur's eight-direction sprite based on a reference photo, with a navy knit cap, a painted face, striped woodland camouflage with player-colored shoulders, a small waist pouch, a knife as the only weapon, and standard infantry death animations. Updated the knife cameo to match the stock OpenRA infantry style and revised the Ukrainian tooltip.
 - Russia bots train Recon Saboteurs to scout ahead, intercept infantry, and capture exposed vehicles.
-- Localized building capture and infiltration announcements and unit acknowledgments for Ukraine and Russia. Restored the original Ukrainian and Russian recordings for building notifications and engineers. HUR agents and Recon Saboteurs use their recorded Thief acknowledgments for infiltration orders.
+- Localized building capture and infiltration announcements and unit acknowledgments for Ukraine and Russia. Restored the original Ukrainian and Russian recordings for building notifications and engineers. HUR agents and Recon Saboteurs use the recorded Ukrainian and Russian Thief acknowledgments for all orders, including attacks.
 - Removed the UAV operator's muzzle flash from standing and prone drone-launch animations.
 - Restricted Chronosphere construction to the standard Allied factions, including after other factions capture an Allied Construction Yard.
+- HUR agents have 8000 health (a rifleman has 5000) and now regenerate 2% of it every second after five seconds without damage. Raised their build limit from 3 to 5 and noted the limit and regeneration in the Ukrainian tooltip.
 
 ## 1.5.4
 

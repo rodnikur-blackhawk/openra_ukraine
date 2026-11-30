@@ -294,6 +294,10 @@ GUR:
 		Name: actor-gur.name
 	Selectable:
 		Class: GUR
+	Captures:
+		Voice: Move
+	Passenger:
+		Voice: Move
 	AttackFrontal:
 		FacingTolerance: 0
 	Armament@PRIMARY:

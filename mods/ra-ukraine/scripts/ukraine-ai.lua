@@ -91,16 +91,16 @@ local ConstructionYardTypes = Set { "fact" }
 local CashTypes = Set { "proc", "silo" }
 local WallTypes = Set { "sbag", "fenc", "brik", "cycl", "barb", "wood", "fenc.civ" }
 local NavalTypes = Set { "ss", "msub", "dd", "ca", "lst", "pt", "seababy", "mazepa" }
-local InfantryTypes = Set { "e1", "e2", "e3", "e4", "e6", "e7", "medi", "mech", "spy", "thf", "shok", "dog",
+local InfantryTypes = Set { "e1", "e2", "e3", "e4", "e6", "e7", "medi", "mech", "spy", "thf", "recon.saboteur", "shok", "dog",
 	"uavop", "gur", "einstein", "delphi", "chan", "c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10" }
 
 -- infantry that rides an APC to the front
 local RiflemenTypes = Set { "e1", "e2", "e3", "e4", "e7", "shok", "uavop", "medi", "mech" }
 -- own units never loaded into a landing craft
-local NotCargoTypes = Set { "harv", "mcv", "mnly", "truk", "dog", "e6", "spy", "thf", "gur", "apc", "btr4",
+local NotCargoTypes = Set { "harv", "mcv", "mnly", "truk", "dog", "e6", "spy", "thf", "recon.saboteur", "gur", "apc", "btr4",
 	"lst", "ratel", "dtrk", "qtnk", "jeep" }
 -- units that are not part of the fighting army for the front line estimate
-local NotArmyTypes = Set { "harv", "mcv", "mnly", "truk", "dog", "e6", "spy", "thf", "gur", "apc", "btr4",
+local NotArmyTypes = Set { "harv", "mcv", "mnly", "truk", "dog", "e6", "spy", "thf", "recon.saboteur", "gur", "apc", "btr4",
 	"ratel", "dtrk", "bohdana", "vilkha", "arty", "v2rl", "medi", "mech" }
 
 -- air defence: type -> reach against aircraft in cells (weapon range)
@@ -117,7 +117,7 @@ local GroundDefence =
 }
 
 -- enemy units hidden from normal sight that a TB2 reveals (cloak, mines, submarines)
-local StealthTypes = Set { "ss", "msub", "stnk", "thf", "gur", "minp", "minv" }
+local StealthTypes = Set { "ss", "msub", "stnk", "thf", "recon.saboteur", "gur", "minp", "minv" }
 
 -- what a Lyutyi / Ratel strike is worth, on top of the building's cost
 local StrikePriority =

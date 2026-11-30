@@ -1,5 +1,9 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.3
+
+- The HUR Agent now uses the regular Thief acknowledgments when boarding or capturing a vehicle.
+
 ## 1.5.2
 
 - Show the Flamingo missile on each charged launch pad in the compatibility build.

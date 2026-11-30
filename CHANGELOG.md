@@ -1,5 +1,20 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.8
+
+- Restricted Chronosphere construction to the standard Allied factions. Capturing an Allied Construction Yard does not unlock it for other factions.
+
+## 1.5.7
+
+- Redrew the Recon Saboteur sprite in all eight directions and reworked the cameo to match the stock OpenRA infantry style.
+- Restored the original Ukrainian and Russian dub recordings for building notifications and engineers. HUR agents and Russian saboteurs reuse their recorded Thief acknowledgments for infiltration orders.
+
+## 1.5.6
+
+- Localized building capture and infiltration announcements and unit acknowledgments for Ukraine and Russia.
+- Redesigned the Recon Saboteur's sprite and knife cameo. The unit now detects cloaked units and mines within four cells.
+- Russia bots train Recon Saboteurs and use them to scout ahead of their army, intercept nearby infantry, and capture exposed vehicles.
+
 ## 1.5.5
 
 - Replaced the Russia faction's Thief in the build menu with a Recon Saboteur. The unit retains stealth, infiltration and vehicle capture, and can lunge at infantry with a knife that deals Attack Dog damage.

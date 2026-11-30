@@ -73,9 +73,10 @@ ThiefVoice:
 
 RussianThiefVoice:
 	Inherits: ThiefVoice
-	DisablePrefixes: Action,Die,Burned,Zapped
-	DisableVariants: Action,Die,Burned,Zapped
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
 	Voices:
+		Action: saffirm1,smout1,sokay1
 		VehicleAction: saffirm1,smout1,sokay1
 
 ShokVoice:

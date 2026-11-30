@@ -82,6 +82,7 @@ local Kinds =
 	lst = "lst",
 	tb2 = "tb2", lyutyi = "lyutyi", f16 = "f16",
 	ratel = "ratel", seababy = "seababy", gur = "gur",
+	["recon.saboteur"] = "recon",
 	bohdana = "arty", vilkha = "arty"
 }
 
@@ -2219,6 +2220,76 @@ local function HandleGUR(bot)
 end
 
 -- ---------------------------------------------------------------------------
+-- Recon saboteurs scout the ground ahead of the army with mine detection.
+
+local function BuildRecon(bot)
+	local unit = "recon.saboteur"
+	local limit = BotType(bot) == "normal" and 2 or 1
+	if bot.player.Faction ~= "russia" or #bot.units.recon >= limit
+		or tick - (bot.reconOrdered or -10000) < 30 * Second
+		or not bot.player.HasPrerequisites({ "barr", "dome", "techlevel.medium" })
+		or bot.player.Cash + bot.player.Resources < Actor.Cost(unit) then
+		return
+	end
+
+	if bot.player.Build({ unit }) then
+		bot.reconOrdered = tick
+		Log(bot.name .. " trains a recon saboteur")
+	end
+end
+
+local function HandleRecon(bot)
+	local bx, by = Base(bot)
+	for _, scout in ipairs(bot.units.recon) do
+		local a = scout.actor
+		if Alive(a) and a.IsIdle then
+			local loc = a.Location
+			local region = RegionAt(LandRegion, loc.X, loc.Y)
+			local prize, infantry, prizeValue, infantryDistance
+			EachEnemy(bot, "ground", function(e)
+				local distance = Dist2(loc.X, loc.Y, e.x, e.y)
+				if distance > 36 or not Alive(e.actor) or Hidden(e.actor)
+					or RegionAt(LandRegion, e.x, e.y) ~= region
+					or DefenceThreat(bot, e.x, e.y, 1) > 0 then
+					return
+				end
+
+				if not e.info.infantry and e.info.cost >= 600 and a.CanCapture(e.actor) then
+					local value = e.info.cost - distance * 5
+					if not prizeValue or value > prizeValue then
+						prize, prizeValue = e.actor, value
+					end
+				elseif e.info.infantry and distance <= 16 and (not infantryDistance or distance < infantryDistance) then
+					infantry, infantryDistance = e.actor, distance
+				end
+			end)
+
+			if prize then
+				a.Capture(prize)
+				Log(bot.name .. " recon saboteur captures " .. prize.Type)
+			elseif infantry then
+				a.Attack(infantry)
+				Log(bot.name .. " recon saboteur ambushes " .. infantry.Type)
+			else
+				local x, y = bx, by
+				if bot.front and bot.target then
+					x, y = StepToward(bot.front.x, bot.front.y, bot.target.x, bot.target.y, 3)
+				elseif bot.stage then
+					x, y = bot.stage.X, bot.stage.Y
+				end
+
+				x, y = OutOfDefences(bot, x, y, bx, by, 1)
+				local dest = SnapTo(LandRegion, region, x, y, 4)
+				if dest and Dist2(loc.X, loc.Y, dest.X, dest.Y) > 4 then
+					a.Move(dest, 1)
+					Log(bot.name .. " recon saboteur scouts the approach")
+				end
+			end
+		end
+	end
+end
+
+-- ---------------------------------------------------------------------------
 -- Bohdana / Vilkha: behind the troops, never in the front line
 
 local Standoff = { bohdana = 8, vilkha = 7 }
@@ -2427,7 +2498,7 @@ local function NewBot(p)
 	{
 		player = p, name = p.InternalName, ukraine = p.Faction == "ukraine",
 		home = home, homeLand = RegionAt(LandRegion, home.X, home.Y),
-		units = { apc = { }, lst = { }, tb2 = { }, lyutyi = { }, f16 = { }, ratel = { }, seababy = { }, gur = { }, arty = { } },
+		units = { apc = { }, lst = { }, tb2 = { }, lyutyi = { }, f16 = { }, ratel = { }, seababy = { }, gur = { }, recon = { }, arty = { } },
 		offset = #Bots * 5, enemies = { }, friends = { }
 	}
 
@@ -2469,6 +2540,7 @@ local function UpdateBot(bot, scanned)
 	if tick % (5 * Second) < UpdateInterval then
 		Try(BuildLandingCraft, bot)
 		Try(BuildDrones, bot)
+		Try(BuildRecon, bot)
 	end
 
 	if scanned and tick % (60 * Second) < ScanInterval then
@@ -2480,6 +2552,7 @@ local function UpdateBot(bot, scanned)
 	Try(HandleRatels, bot)
 	Try(HandleSeaBabies, bot)
 	Try(HandleGUR, bot)
+	Try(HandleRecon, bot)
 	Try(HandleArtillery, bot)
 	Try(HandleFighters, bot)
 end

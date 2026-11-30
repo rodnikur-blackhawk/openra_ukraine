@@ -66,15 +66,15 @@ ThiefVoice:
 	Variants:
 		ukraine: .wav
 		russia: .wav
-	DisablePrefixes: Action,VehicleAction,Die,Burned,Zapped
-	DisableVariants: Action,VehicleAction,Die,Burned,Zapped
+	DisablePrefixes: VehicleAction,Die,Burned,Zapped
+	DisableVariants: VehicleAction,Die,Burned,Zapped
 	Voices:
 		VehicleAction: scandy,sclean1,ssteal1
 
 RussianThiefVoice:
 	Inherits: ThiefVoice
-	DisablePrefixes: Action,Die,Burned,Zapped
-	DisableVariants: Action,Die,Burned,Zapped
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
 	Voices:
 		VehicleAction: saffirm1,smout1,sokay1
 

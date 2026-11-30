@@ -1,5 +1,9 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.4
+
+- The Thief uses Russian acknowledgments when boarding or capturing vehicles for the Russia faction.
+
 ## 1.5.3
 
 - The HUR Agent now uses the regular Thief acknowledgments when boarding or capturing a vehicle.

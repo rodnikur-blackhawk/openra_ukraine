@@ -1,5 +1,9 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.8
+
+- Restricted Chronosphere construction to the standard Allied factions. Capturing an Allied Construction Yard does not unlock it for other factions.
+
 ## 1.5.7
 
 - Redrew the Recon Saboteur sprite in all eight directions and reworked the cameo to match the stock OpenRA infantry style.

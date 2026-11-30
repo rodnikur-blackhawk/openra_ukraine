@@ -1,7 +1,7 @@
 # Based on OpenRA Red Alert content installer, release-20250330 (GPL-3.0-or-later).
 Metadata:
 	Title: mod-title
-	Version: 1.5.8
+	Version: 1.5.9
 	Hidden: true
 
 FileSystem: DefaultFileSystem

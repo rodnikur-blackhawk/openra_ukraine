@@ -47,6 +47,7 @@ FileSystem: UkrainianContentFileSystem
 		ra|bits/desert
 		ukraine|bits
 		ukraine|audio/ukraine
+		ukraine|audio/russia
 	RequiredContentFiles:
 		content|expand/chrotnk1.aud
 		content|expand/fixit1.aud

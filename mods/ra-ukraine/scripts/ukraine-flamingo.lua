@@ -3,6 +3,7 @@ local PreviousTick = Tick
 local installations = {}
 local trackedTag = "flamingo-installation-tracked"
 local ticks = 0
+local detectorsCreated = false
 
 local function SetCondition(building, state, key, condition, enabled)
 	if enabled and not state[key] then
@@ -22,6 +23,20 @@ Tick = function()
 		if building.Type == "flamingo" and building.IsInWorld and not building.IsDead and not building.HasTag(trackedTag) then
 			building.AddTag(trackedTag)
 			installations[#installations + 1] = { building = building }
+			if building.AcceptsCondition("flamingo-timer-enabled") then
+				if not detectorsCreated then
+					for _, player in ipairs(Player.GetPlayers(function() return true end)) do
+						Actor.Create("flamingo-ready-detector", true, { Owner = player, Location = CPos.New(0, 0) })
+					end
+					detectorsCreated = true
+				end
+				local function ResetMissileTimer()
+					building.GrantCondition("flamingo-timer-reset", 1)
+				end
+				Trigger.OnCapture(building, ResetMissileTimer)
+				Trigger.OnInfiltrated(building, ResetMissileTimer)
+				building.GrantCondition("flamingo-timer-enabled")
+			end
 		end
 	end
 	for i = #installations, 1, -1 do

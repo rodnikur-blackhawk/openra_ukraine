@@ -298,6 +298,8 @@ GUR:
 		Voice: Move
 	Passenger:
 		Voice: Move
+	Infiltrates:
+		Voice: Move
 	AttackFrontal:
 		FacingTolerance: 0
 	Armament@PRIMARY:

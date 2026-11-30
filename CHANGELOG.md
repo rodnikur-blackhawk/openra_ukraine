@@ -1,5 +1,10 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.7
+
+- Redrew the Recon Saboteur sprite in all eight directions and reworked the cameo to match the stock OpenRA infantry style.
+- Restored the original Ukrainian and Russian dub recordings for building notifications and engineers. HUR agents and Russian saboteurs reuse their recorded Thief acknowledgments for infiltration orders.
+
 ## 1.5.6
 
 - Localized building capture and infiltration announcements and unit acknowledgments for Ukraine and Russia.

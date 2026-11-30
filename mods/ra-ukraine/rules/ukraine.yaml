@@ -330,6 +330,9 @@ RECON.SABOTEUR:
 		Name: actor-recon-saboteur.name
 	Mobile:
 		PauseOnCondition: knife-cooldown
+	DetectCloaked:
+		DetectionTypes: Cloak, Mine
+		Range: 4c0
 	Armament:
 		Weapon: SaboteurKnife
 		ReloadingCondition: knife-cooldown

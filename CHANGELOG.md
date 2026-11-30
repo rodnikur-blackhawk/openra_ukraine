@@ -1,5 +1,11 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.6
+
+- Localized building capture and infiltration announcements and unit acknowledgments for Ukraine and Russia.
+- Redesigned the Recon Saboteur's sprite and knife cameo. The unit now detects cloaked units and mines within four cells.
+- Russia bots train Recon Saboteurs and use them to scout ahead of their army, intercept nearby infantry, and capture exposed vehicles.
+
 ## 1.5.5
 
 - Replaced the Russia faction's Thief in the build menu with a Recon Saboteur. The unit retains stealth, infiltration and vehicle capture, and can lunge at infantry with a knife that deals Attack Dog damage.

@@ -53,7 +53,7 @@ Player:
 		RequiresCondition: enable-rush-ai && ukraine-lua-ai
 		SquadSize: 20
 		NavalUnitsTypes: ss, msub, dd, ca, pt, mazepa
-		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, bohdana, vilkha, seababy
+		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, recon.saboteur, bohdana, vilkha, seababy
 		ConstructionYardTypes: fact
 		AirUnitsTypes: mig, yak, heli, hind, mh60
 		AircraftTargetType: AirborneActor
@@ -63,7 +63,7 @@ Player:
 		RequiresCondition: enable-normal-ai && ukraine-lua-ai
 		SquadSize: 40
 		NavalUnitsTypes: ss, msub, dd, ca, pt, mazepa
-		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, bohdana, vilkha, seababy
+		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, recon.saboteur, bohdana, vilkha, seababy
 		ConstructionYardTypes: fact
 		NavalProductionTypes: spen, syrd, spen.ukraine
 		AirUnitsTypes: mig, yak, heli, hind, mh60
@@ -74,7 +74,7 @@ Player:
 		RequiresCondition: enable-turtle-ai && ukraine-lua-ai
 		SquadSize: 10
 		NavalUnitsTypes: ss, msub, dd, ca, pt, mazepa
-		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, mnly, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, bohdana, vilkha, seababy
+		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, mnly, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, recon.saboteur, bohdana, vilkha, seababy
 		ConstructionYardTypes: fact
 		NavalProductionTypes: spen, syrd, spen.ukraine
 		AirUnitsTypes: mig, yak, heli, hind, mh60
@@ -85,7 +85,7 @@ Player:
 		RequiresCondition: enable-naval-ai && ukraine-lua-ai
 		SquadSize: 1
 		NavalUnitsTypes: ss, msub, dd, ca, pt, mazepa
-		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, bohdana, vilkha, seababy
+		ExcludeFromSquadsTypes: harv, mcv, dog, badr.bomber, u2, f16, apc, btr4, lst, tb2, lyutyi, ratel, gur, recon.saboteur, bohdana, vilkha, seababy
 		ConstructionYardTypes: fact
 		NavalProductionTypes: spen, syrd, spen.ukraine
 		AirUnitsTypes: mig, yak, heli, hind, mh60

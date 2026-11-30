@@ -1,5 +1,9 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.2
+
+- Show the Flamingo missile on each charged launch pad in the compatibility build.
+
 ## 1.5.1
 
 - Fixed the Ukrainian EVA announcement cutting off when leaving a mission.

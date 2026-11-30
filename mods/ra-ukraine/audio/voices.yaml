@@ -79,6 +79,16 @@ RussianThiefVoice:
 		Action: saffirm1,smout1,sokay1
 		VehicleAction: saffirm1,smout1,sokay1
 
+# HUR agents and recon saboteurs answer every order, attacks included, with
+# the recorded Ukrainian or Russian Thief acknowledgments.
+LocalizedAgentVoice:
+	Inherits: ThiefVoice
+	DisablePrefixes: Die,Burned,Zapped
+	DisableVariants: Die,Burned,Zapped
+	Voices:
+		Action: saffirm1,smout1,sokay1
+		VehicleAction: saffirm1,smout1,sokay1
+
 ShokVoice:
 	Prefixes:
 		ukraine: ua_unt_

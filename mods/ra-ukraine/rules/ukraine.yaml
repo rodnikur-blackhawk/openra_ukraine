@@ -286,14 +286,26 @@ GUR:
 	Buildable:
 		BuildPaletteOrder: 110
 		Prerequisites: ~barr, dome, ~infantry.ukraine, ~techlevel.medium
-		BuildLimit: 3
+		BuildLimit: 5
 		Description: actor-gur.description
 	Valued:
 		Cost: 900
 	Tooltip:
 		Name: actor-gur.name
+	Health:
+		HP: 8000
+	ChangesHealth@GUR:
+		PercentageStep: 2
+		Delay: 25
+		StartIfBelow: 100
+		DamageCooldown: 125
 	Selectable:
 		Class: GUR
+	-GrantConditionOnPrerequisite@RUSSIANTHIEFVOICE:
+	-Voiced@RUSSIA:
+	Voiced:
+		VoiceSet: LocalizedAgentVoice
+		-RequiresCondition:
 	Captures:
 		Voice: Move
 	Passenger:
@@ -330,6 +342,11 @@ RECON.SABOTEUR:
 		Description: actor-recon-saboteur.description
 	Tooltip:
 		Name: actor-recon-saboteur.name
+	-GrantConditionOnPrerequisite@RUSSIANTHIEFVOICE:
+	-Voiced@RUSSIA:
+	Voiced:
+		VoiceSet: LocalizedAgentVoice
+		-RequiresCondition:
 	Mobile:
 		PauseOnCondition: knife-cooldown
 	DetectCloaked:

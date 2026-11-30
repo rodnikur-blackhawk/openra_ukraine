@@ -1,5 +1,11 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.6
+
+- Redrew the Recon Saboteur from a reference photo: a navy knit cap, a painted face, striped woodland camouflage with player-colored shoulders, a small waist pouch, and a knife as the only weapon.
+- HUR agents now regenerate 2% of their health every second after five seconds without damage. Their health stays at 8000. Raised their build limit from 3 to 5 and noted the limit and regeneration in the Ukrainian tooltip.
+- HUR agents and Recon Saboteurs answer attack orders with the recorded Ukrainian and Russian Thief acknowledgments instead of the English ones.
+
 ## 1.5.5
 
 - Replaced the Russian faction's Thief in the build menu with the Recon Saboteur. The unit retains stealth, infiltration and vehicle capture, attacks infantry at close range with a knife that deals Attack Dog damage, and detects cloaked units and mines within four cells.

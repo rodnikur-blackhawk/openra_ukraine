@@ -14,6 +14,9 @@
 		RandomFactionMembers: russia
 
 World:
+	ObjectivesPanel:
+		# Let the Ukrainian EVA finish its 3.46-second Leave notification.
+		ExitDelay: 3600
 	StartingUnits@lightsoviet:
 		Factions: soviet, russia
 	StartingUnits@heavysoviet:

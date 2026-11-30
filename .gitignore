@@ -5,10 +5,11 @@
 !/README.md
 !/INSTALL.md
 !/CHANGELOG.md
-!/OpenRA-Red-Alert-Ukraine-1.5.0-Compatibility.zip
+!/OpenRA-Red-Alert-Ukraine-*-Compatibility.zip
 !/RedAlert-Ukraine.exe
 !/RedAlert-Ukraine.cmd
 !/launcher/
+!/tools/
 !/mods/
 /mods/*
 !/mods/ra-ukraine/

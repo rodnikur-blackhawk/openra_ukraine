@@ -1,5 +1,13 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.1
+
+- Fixed the Ukrainian EVA announcement cutting off when leaving a mission.
+- Restored the stock APC model for the Allies while keeping Ukraine's BTR.
+- Moved main-menu reinforcements outside the visible area.
+- Added Russian EVA and unit recordings for the Russia faction.
+- The release builder takes the version from this changelog and displays it in the OpenRA main menu. The compatibility build adds the `-compat` suffix.
+
 ## 1.5.0
 
 ### Ukrainian localization

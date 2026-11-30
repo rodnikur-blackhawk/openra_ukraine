@@ -52,14 +52,38 @@ def compatibility_files(manifests, version):
 
     rules_path = f"{MOD}/rules/ukraine.yaml"
     rules = (ROOT / rules_path).read_text(encoding="utf-8")
+    launch_power = re.search(r"(?m)^\tNukePower@flamingo:\n((?:\t\t[^\n]*\n)+)", rules)
+    charge = re.search(r"(?m)^\t\tChargeInterval: ([0-9]+)$", launch_power[1] if launch_power else "")
+    if not charge:
+        raise ValueError("Expected a charge interval for the Flamingo support power.")
+    # Cloak receives the stock support-power activation event and restarts its timer.
+    # A dedicated detector for each player keeps this visual timer from providing stealth.
     rules = replace_once(
         rules,
         "\tGrantConditionOnSupportPowerReady:\n"
-        "\t\tCondition: flamingo-ready\n"
-        "\tWithIdleOverlay@MISSILE:\n"
-        "\t\tSequence: ready-missile\n"
-        "\t\tRequiresCondition: flamingo-ready && !disabled && !build-incomplete\n",
-        "",
+        "\t\tCondition: flamingo-ready\n",
+        "\tExternalCondition@FLAMINGOTIMER:\n"
+        "\t\tCondition: flamingo-timer-enabled\n"
+        "\tExternalCondition@FLAMINGOTIMERRESET:\n"
+        "\t\tCondition: flamingo-timer-reset\n"
+        "\tCloak@FLAMINGOREADY:\n"
+        f"\t\tInitialDelay: {charge[1]}\n"
+        f"\t\tCloakDelay: {charge[1]}\n"
+        "\t\tUncloakOn: SupportPower\n"
+        "\t\tCloakedCondition: flamingo-ready\n"
+        "\t\tCloakStyle: None\n"
+        "\t\tDetectionTypes: FlamingoReady\n"
+        "\t\tPauseOnCondition: disabled || build-incomplete\n"
+        "\t\tRequiresCondition: flamingo-timer-enabled && !flamingo-timer-reset\n",
+    )
+    rules += (
+        "\n\nflamingo-ready-detector:\n"
+        "\tAlwaysVisible:\n"
+        "\tImmobile:\n"
+        "\t\tOccupiesSpace: false\n"
+        "\tDetectCloaked@FLAMINGOREADY:\n"
+        "\t\tDetectionTypes: FlamingoReady\n"
+        "\t\tRange: 1000000c0\n"
     )
 
     install = (ROOT / "tools/INSTALL.compat.md").read_text(encoding="utf-8").replace("@VERSION@", version)

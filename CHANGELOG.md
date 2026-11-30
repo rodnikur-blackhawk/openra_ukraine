@@ -1,5 +1,9 @@
 # Red Alert: Ukraine - OpenRA Edition
 
+## 1.5.9
+
+- Reworked the Recon Saboteur from the stock Rifle Infantry sprite, with a navy knit cap, a backpack, a knife, player-colored uniforms, and standard infantry death animations. Updated the Ukrainian tooltip to describe the melee knife attack.
+
 ## 1.5.8
 
 - Restricted Chronosphere construction to the standard Allied factions. Capturing an Allied Construction Yard does not unlock it for other factions.
